@@ -1,0 +1,376 @@
+[
+{
+"n": "Versova to Bhayandar coastal road",
+"x": 72.813,
+"y": 19.204,
+"s": "Under way",
+"t": "A 26 km road north from Versova, more than half of it on stilts. The Supreme Court let it go ahead in March 2026. The city says about 9,000 mangroves will be destroyed and about 37,000 more affected and replanted. Completion is expected in 2029.",
+"f": "Fishers from Charkop, Malvani, Gorai, Manori, Marve and Aksa are affected. Some say catches have fallen since piling began, and that they were not consulted.",
+"u": "https://dialogue.earth/en/nature/mumbai-fishers-raise-alarm-over-plight-of-45000-mangroves/",
+"w": "Dialogue Earth, April 2026"
+},
+{
+"n": "Manori desalination plant",
+"x": 72.787,
+"y": 19.211,
+"s": "Approved",
+"t": "A 12-acre plant to make 200 million litres of drinking water a day by 2029, with another 200 million planned. Final coastal clearance came on 28 April 2026.",
+"f": "Fishers fear the salty waste water will hurt fishing, and say they were not consulted. They led a protest at Manori in August 2026. On 17 December boats surrounded the survey rig at sea, with fishers of 11 villages. The city says the intake and outfall have safeguards, and that it met fishers in March and August.",
+"u": "https://www.freepressjournal.in/mumbai/manori-residents-protest-bmcs-11166-crore-desalination-plant-over-coastal-and-fishing-concerns",
+"w": "Free Press Journal, August 2026",
+"m": [
+[
+"https://www.freepressjournal.in/mumbai/mumbai-fishermen-surround-offshore-rig-of-bmcs-manori-desalination-plant-demand-immediate-halt-to-construction-work",
+"Free Press Journal, December 2026"
+]
+]
+},
+{
+"n": "Salt pan land for Dharavi housing",
+"x": 72.956,
+"y": 19.148,
+"s": "Allotted",
+"t": "About 256 acres of former salt pans in Mulund, Bhandup and Kanjurmarg, allotted for housing under the Dharavi redevelopment. Another 55 acres at Wadala were already being built on for government offices and quarters.",
+"f": "What this means for salt workers and creek fishers has not been read yet.",
+"u": "https://www.freepressjournal.in/mumbai/dharavi-redevelopment-project-update-state-government-designates-about-256-acres-salt-pan-land",
+"w": "Free Press Journal, April 2025"
+},
+{
+"n": "Thane Coastal Road 2",
+"x": 72.976,
+"y": 19.176,
+"s": "Proposed",
+"t": "A 7.1 km raised road along Thane Creek from Mulund East to Balkum. The state coastal authority cleared it in September 2026 and it still needs the Union ministry. 680 mangroves would be lost for good and 1,053 damaged during construction, says that clearance. In December 2026 a minister told the Assembly that 1,133 would be affected, and asked for a fresh report.",
+"f": "The report does not mention fishers. Chendani, Vitawa and Rabodi koliwadas are close by.",
+"u": "https://theprint.in/india/680-mangroves-to-be-permanently-lost-as-thane-coastal-road-2-gets-mczma-nod/3079652/?amp=",
+"w": "PTI in ThePrint, October 2026",
+"m": [
+[
+"https://marathi.freepressjournal.in/thane/thane-creek-coastal-road-project-1133-mangrove-trees-affected-madhuri-misal-confirms",
+"Free Press Journal, December 2026, in Marathi"
+]
+]
+},
+{
+"n": "Thane Creek Bridge 3",
+"x": 72.974,
+"y": 19.064,
+"s": "Built, claims open",
+"t": "The third road bridge between Mumbai and Vashi. The Bombay High Court turned down a proposed payment of Rs 141 crore to fishers and told a task force to decide compensation within six months, from evidence.",
+"f": "The cooperatives that went to court represent fishers of Vashi, Juhu, Koparkhairane, Ghansoli and Diva.",
+"u": "https://swarajyamag.com/news-brief/bombay-high-court-rejects-tiss-backed-rs-141-crore-compensation-for-thane-creek-fishermen-orders-evidence-based-review",
+"w": "Swarajya, October 2026"
+},
+{
+"n": "Airport bridges, Panvel Creek",
+"x": 73.048,
+"y": 19.003,
+"s": "Built, claims open",
+"t": "Bridges linked to Navi Mumbai airport cross Panvel Creek. The Bombay High Court ordered a committee to hear fishers' claims and decide them within three months.",
+"f": "3,151 traditional fishers from Diwale, Vaghivali, Peth, Rodpali, Belpada, Motha Khanda and Taloja say the pillars narrowed channels, brought silt and blocked boat routes. The planning agency Cidco denies causing the damage.",
+"u": "https://remumbai.in/2026/11/02/navi-mumbai-airport-works-hc-orders-assessment-of-livelihood-losses-of-3151-fishermen/",
+"w": "Re-mumbai, November 2026"
+},
+{
+"n": "Sassoon Dock godowns",
+"x": 72.8262,
+"y": 18.9105,
+"s": "Disputed",
+"t": "In November 2025 the port authority sealed 18 godowns at the city's old fishing dock and planned to auction them. It says the space will go back to the fish trade, with a modern market.",
+"f": "Traders and Koli women who worked there were displaced. Unions call the auction a scam and blame years of unpaid rent on the state fisheries corporation.",
+"u": "https://www.outlookindia.com/national/why-sassoon-fishing-community-is-up-in-arms-against-mumbai-port-authority-explained",
+"w": "Outlook, November 2025"
+},
+{
+"n": "Bandra to Versova sea link",
+"x": 72.811,
+"y": 19.092,
+"s": "Under way",
+"t": "A 9.6 km bridge along the open shore. About 32% was built by April 2026, nearly seven years after work began.",
+"f": "At a hearing in January 2020 people from Chimbai, Khar Danda, Juhu and Versova voted against it. Researchers who were there say the agency building it sent nobody. A survey by the Tata Institute of Social Sciences counted 1,637 fisherfolk affected, 864 of them at Khar Danda. In March 2026 the state set up a group to work out losses and compensation. Its report has not been found.",
+"u": "https://www.pressreader.com/india/hindustan-times-st-mumbai/20220617/281689733476395",
+"w": "Hindustan Times, June 2022",
+"m": [
+[
+"https://www.sciencedirect.com/science/article/pii/S0016718523001318",
+"Movik, Adam and Alankar, 2023"
+],
+[
+"https://www.freepressjournal.in/mumbai/versova-bandra-sea-link-achieves-32-civil-progress-after-seven-years-foundation-works-advancing-steadily",
+"Free Press Journal, April 2026"
+],
+[
+"https://www.freepressjournal.in/mumbai/maharashtra-forms-special-study-group-to-assess-compensation-for-fishermen-affected-by-versovabandra-sea-link-project",
+"Free Press Journal, March 2026"
+]
+]
+},
+{
+"n": "Coastal road at Worli",
+"x": 72.8115,
+"y": 19.019,
+"s": "Built, plan changed",
+"t": "The city’s part runs 9.9 km from Marine Drive to Worli, and meets the older sea link over the water beside Worli Koliwada. The rules were changed in 2015 to allow the sea to be filled for roads. The whole road was planned with 111 hectares of filling. The first plan left 60 m between pillars at Worli.",
+"f": "About 700 small-boat fishers work the shallows here. A 2023 study says they were barred from casting nets once building began, and that a cooperative leader spoke of lobster and tiger prawn grounds lost under the fill. Fishers of Cleveland Bunder asked for 200 m to take boats through safely, and protests held up work for months. In December 2022 the city agreed to one gap of 120 m. In 2026 a fishers’ union also blamed the road and channel dredging for salt water in koliwada wells.",
+"u": "https://www.freepressjournal.in/mumbai/fishing-community-relieved-as-tweaks-made-to-coastal-road-blueprint",
+"w": "Free Press Journal, December 2022",
+"m": [
+[
+"https://www.sciencedirect.com/science/article/pii/S0016718523001318",
+"Movik, Adam and Alankar, 2023"
+],
+[
+"https://www.freepressjournal.in/mumbai/mumbai-fishermen-warn-of-saltwater-intrusion-threat-to-koliwada-wells-amid-coastal-development",
+"Free Press Journal, April 2026"
+]
+]
+},
+{
+"n": "Atal Setu, the harbour bridge",
+"x": 72.918,
+"y": 18.988,
+"s": "Built, claims open",
+"t": "The sea bridge from Sewri to the Uran side.",
+"f": "A society of 1,210 Koli members went to the Bombay High Court in 2024 for compensation. It claims fish in the creek fell by 60% during construction. The outcome has not been found.",
+"u": "https://www.barandbench.com/news/koli-community-moves-bombay-high-court-seeking-compensation-for-losses-due-to-atal-setu",
+"w": "Bar and Bench, August 2024"
+},
+{
+"n": "Madh to Versova bridge",
+"x": 72.8005,
+"y": 19.1455,
+"s": "Allowed by the court, forest clearance awaited",
+"t": "A 2 km bridge over the mouth of Malad Creek, in place of a ferry crossing or a 20 km drive. In September 2026 the Bombay High Court let the city cut 1,237 mangroves for it, up from the 560 first asked for. The city must plant 39,000 and watch them for ten years. By early December it had begun checking the ground. It plans to finish by March 2029.",
+"f": "No report of the forest department’s final clearance has been found, and no fishers’ account has been read yet. The bridge would cross the way out to sea for Versova’s boats.",
+"u": "https://www.freepressjournal.in/mumbai/versova-madh-island-bridge-a-genuine-public-cause-bombay-hc-allows-felling-of-1237-mangroves",
+"w": "Free Press Journal, September 2026",
+"m": [
+[
+"https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/hc-clears-mangrove-felling-for-versova-madh-bridge/101551",
+"Construction World, December 2026"
+],
+[
+"https://madhlocal.in/guides/versova-madh-bridge-status/",
+"Madh Local, on the clearances, October 2026"
+]
+]
+},
+{
+"n": "Versova fishing harbour",
+"x": 72.8075,
+"y": 19.148,
+"s": "Proposed",
+"t": "A Rs 499 crore plan to develop the harbour was sent to the Union government by February 2026. Smaller works include a stronger fishing platform and floating jetties at Versova and Madh.",
+"f": "The state says it is meant to make landing fish safer and easier. No fishers’ account has been read yet.",
+"u": "https://www.freepressjournal.in/mumbai/maharashtra-minister-nitesh-rane-reviews-versovamadh-coastal-works-499-crore-fishing-harbour-proposal-sent-for-approval",
+"w": "Free Press Journal, February 2026"
+},
+{
+"n": "Radio Club jetty, Colaba",
+"x": 72.8315,
+"y": 18.9185,
+"s": "Under way in February 2026",
+"t": "A Rs 229 crore passenger jetty and terminal beside the Gateway of India. The courts turned down petitions against it. It was due to open in August 2026. Whether it did has not been checked.",
+"f": "The report does not mention fishers. Colaba’s fishing boats lie close by.",
+"u": "https://www.freepressjournal.in/mumbai/gateway-of-india-passenger-jetty-project-cleared-by-courts-set-for-august-launch-despite-protests",
+"w": "Free Press Journal, February 2026"
+},
+{
+"n": "Ferry Wharf fish jetty",
+"x": 72.8515,
+"y": 18.9585,
+"s": "Proposed in 2023",
+"t": "A larger fish jetty at Bhaucha Dhakka, to handle 1,300 boats in place of 300, with cooled auction halls and controlled entry.",
+"f": "Vendors there told a reporter nobody had informed them. A fishworkers’ union feared small sellers would be shut out.",
+"u": "https://citizenmatters.in/?p=18976",
+"w": "Citizen Matters, September 2023"
+},
+{
+"n": "Victoria Dock marina",
+"x": 72.8462,
+"y": 18.9525,
+"s": "Awaiting clearance in May 2026",
+"t": "A marina with 604 yacht berths, a hotel, a clubhouse and a sailing school, over 41.5 hectares of the old docks.",
+"f": "The report does not mention fishers.",
+"u": "https://www.freepressjournal.in/mumbai/mumbai-marina-project-at-victoria-dock-likely-to-begin-post-monsoon-pending-clearance",
+"w": "Free Press Journal, May 2026"
+},
+{
+"n": "Darukhana evictions",
+"x": 72.853,
+"y": 18.983,
+"s": "Homes demolished",
+"t": "In May 2026 the port authority pulled down about 100 homes, of some 480 people, on its waterfront land near Sewri.",
+"f": "Residents say the settlement grew around port work, and ask for a house for a house. No fishers are named.",
+"u": "https://www.landconflictwatch.org/conflicts/darukhana-demolition-of-around-100-homes-by-mumbai-port-authority-triggers-rehabilitation-movement",
+"w": "Land Conflict Watch, July 2026"
+},
+{
+"n": "Karanja fishing harbour",
+"x": 72.9475,
+"y": 18.8455,
+"s": "Built, silted",
+"t": "The new harbour at Uran filled with silt. In September 2026 the state approved Rs 136.76 crore for dredging, 370 m more wharf, auction halls and an ice factory.",
+"f": "At low tide boats can wait four to six hours to unload, and hundreds are sometimes stuck.",
+"u": "https://www.freepressjournal.in/mumbai/maharashtra-govt-sanctions-13676-crore-for-karanja-fishing-harbour-development-in-uran",
+"w": "Free Press Journal, September 2026"
+},
+{
+"n": "Sheva Koliwada and the port",
+"x": 72.9365,
+"y": 18.896,
+"s": "Unsettled since the 1980s",
+"t": "The port at Nhava Sheva took the village’s land in the early 1980s. Its fishing families were moved to a transit camp at Uran, now called Hanuman Koliwada.",
+"f": "In 2023, 256 families lived on 1.9 hectares. They had been promised 17. They said there was no room to dry or store fish, and some went back to the old village site that January.",
+"u": "https://citizenmatters.in/livelihood-a-missing-puzzle-in-the-incomplete-picture-of-fair-resettlement-at-uran-koliwada-47383",
+"w": "Citizen Matters, March 2023"
+},
+{
+"n": "Nerul boat terminal",
+"x": 73.0085,
+"y": 19.0185,
+"s": "Built, unused in 2024",
+"t": "A Rs 148 crore passenger terminal, ready since December 2021 and still shut in July 2024. Records showed it had no state environmental clearance.",
+"f": "The report does not mention fishers. It says the access road had blocked the tide to a lake used by flamingos.",
+"u": "https://www.freepressjournal.in/amp/mumbai/navi-mumbai-no-environmental-clearance-for-nerul-jetty-rti-reveals",
+"w": "Free Press Journal, July 2024"
+},
+{
+"n": "Vadhavan port",
+"x": 72.655,
+"y": 19.93,
+"s": "Under way, disputed",
+"t": "A deep-water port off Vadhavan, planned at Rs 76,220 crore, with 1,448 hectares of sea filled and a breakwater of about 10 km. The foundation stone was laid in August 2024. The first phase is due in 2029.",
+"f": "The port’s study counted 20,809 fishing people in 5,333 households. Local groups say more than 200 people who fish by hand were left out. In December 2026 the port company set payments for 16 villages, up to Rs 43.9 lakh for a dol-net boat owner and up to Rs 5.07 lakh for a family of small fishers or fish workers. The committee opposing the port rejects the package. It says the welfare fund was halved to Rs 50 crore, and that a new 500 m rule could leave many fishers out. Sit-ins at Vadhavan and Varor go on, and people ask for the port to be cancelled.",
+"u": "https://theprint.in/india/fishermen-compensation-package-finalised-for-greenfield-vadhvan-port-project-in-palghar/3129970/",
+"w": "PTI, on ThePrint, December 2026",
+"m": [
+[
+"https://pudhari.news/maharashtra/palghar/vadhavan-port-project-fishermen-protest-compensation-package-palghar-sb97",
+"Pudhari, December 2026, in Marathi"
+],
+[
+"https://ruralindiaonline.org/article/vadhavan-fisherfolks-nets-in-troubled-waters",
+"Jyoti Shinoli, PARI, August 2026"
+],
+[
+"https://www.etvbharat.com/en/state/cjp-says-it-will-take-part-in-ongoing-stir-against-proposed-vadhvan-mega-port-in-palghar-enn26122005928",
+"PTI, on ETV Bharat, December 2026"
+],
+[
+"https://www.freepressjournal.in/mumbai/massive-protest-in-palghar-as-thousands-march-against-vadhvan-port-and-mega-projects-submit-memorandum",
+"Free Press Journal, January 2026"
+]
+]
+},
+{
+"n": "Murbe port",
+"x": 72.685,
+"y": 19.752,
+"s": "Proposed, disputed",
+"t": "JSW Infrastructure and the state’s Maritime Board want a port here. The plan grew from 3 berths to 16, with 1,065 acres of sea filled and a breakwater of 10 km towards Satpati. Whether it has been cleared was not found.",
+"f": "Six villages opposed it: Murbe, Nandgaon, Kumbhavli, Alewadi, Navapur and Satpati. Thousands came to the public hearing in October 2025.",
+"u": "https://www.freepressjournal.in/mumbai/palghar-news-boisar-erupts-in-protest-against-19000-crore-murbe-port-project",
+"w": "Free Press Journal, October 2025",
+"m": [
+[
+"https://www.theweek.in/wire-updates/national/2025/10/06/wrg3-mh-project-protest.html",
+"PTI, on The Week, October 2025"
+]
+]
+},
+{
+"n": "Revas to Karanja bridge",
+"x": 72.938,
+"y": 18.822,
+"s": "Under way",
+"t": "A four-lane bridge of 2 km over the mouth of Dharamtar Creek, over 10 km with its approaches. The pillars were going up in March 2026. It is due in March 2028.",
+"f": "The report does not mention fishers.",
+"u": "https://www.freepressjournal.in/mumbai/mumbai-in-motion-revaskaranja-bridge-to-slash-uranalibaug-travel-to-30-minutes",
+"w": "Free Press Journal, March 2026"
+},
+{
+"n": "Karanja Terminal",
+"x": 72.957,
+"y": 18.852,
+"s": "Built, to be enlarged",
+"t": "Adani Ports bought this terminal in December 2026 for Rs 682 crore, and plans to double it to 10 million tonnes a year. It has approval to fill 200 acres.",
+"f": "The report does not mention fishers. The fishing harbour of Karanja is close by.",
+"u": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
+"w": "YourStory, December 2026"
+},
+{
+"n": "Dharamtar port",
+"x": 73.025,
+"y": 18.705,
+"s": "Cleared to grow, June 2026",
+"t": "JSW’s port on Dharamtar Creek may go from 33.95 to 54 million tonnes a year. The government’s own experts noted coal and ore dust on the mangroves.",
+"f": "The report does not mention fishers.",
+"u": "https://indianinfrastructure.com/2026/06/05/jsw-dharamtar-port-expansion-gets-green-nod/",
+"w": "Indian Infrastructure, June 2026"
+},
+{
+"n": "Mandwa marina and Rewas jetty",
+"x": 72.8795,
+"y": 18.8045,
+"s": "Under way",
+"t": "The marina at Mandwa was 58% done in April 2026. The ferry jetty needed urgent repair, said engineers from IIT Bombay.",
+"f": "The report does not mention fishers.",
+"u": "https://www.freepressjournal.in/mumbai/maharashtra-minister-nitesh-rane-orders-fast-track-development-of-mandwa-marina-rewas-jetty-ahead-of-monsoon",
+"w": "Free Press Journal, April 2026"
+},
+{
+"n": "Akshi walls, jetties and dredging",
+"x": 72.8885,
+"y": 18.624,
+"s": "Under way",
+"t": "Walls of 2,235 m on both sides of the creek mouth, two jetties and a dredged channel, for Rs 127.6 crore. Work was given out in March 2026, for 24 months.",
+"f": "Silt makes boats wait for high tide. About 863 fishers of Akshi Sakhar land some 2,300 tonnes a year.",
+"u": "https://www.freepressjournal.in/mumbai/groundbreaking-ceremony-held-for-ambitious-groynes-jetty-and-dredging-project-at-akshi-minister-nitesh-rane",
+"w": "Free Press Journal, April 2026"
+},
+{
+"n": "Kharghar to Belapur coastal road",
+"x": 73.053,
+"y": 19.019,
+"s": "Allowed by the court, with conditions",
+"t": "A six-lane road of 9.68 km planned by Cidco, at about Rs 1,200 crore. On 23 December 2026 the Bombay High Court let it go ahead. 1,139 mangroves may be felled, but none before final forest clearance, and Cidco must study what it does to the flamingos near DPS Lake.",
+"f": "The report does not mention fishers. Belpada and Belapur koliwadas are close by.",
+"u": "https://www.freepressjournal.in/mumbai/bombay-hc-clears-cidcos-1200-crore-navi-mumbai-coastal-road-project-involving-felling-of-1139-mangroves-imposes-strict-safeguards",
+"w": "Free Press Journal, December 2026"
+},
+{
+"n": "Uran bypass",
+"x": 72.944,
+"y": 18.884,
+"s": "Open, claims open",
+"t": "A Cidco road that crosses the creek at Uran. It opened to traffic around October 2026.",
+"f": "Fishers say it was built 800 to 900 m through the creek when a crossing of 300 m was possible, that rubble was left in the water, and that a trip of four hours now takes eight to ten. They say 132 of them are unpaid despite court directions. Cidco did not reply to the paper.",
+"u": "https://www.freepressjournal.in/mumbai/navi-mumbai-news-two-years-on-uran-fishermen-struggle-to-make-a-living-as-bypass-construction-chokes-creek",
+"w": "Free Press Journal, December 2026"
+},
+{
+"n": "Navi Mumbai airport, villages moved",
+"x": 73.0665,
+"y": 18.9945,
+"s": "Moved by 2022",
+"t": "Ten villages were cleared for the airport, which opened in October 2025. About 2,400 families had left by November 2019 and some 200 were still bargaining. All 3,070 buildings were gone by June 2022. Counts of the families run from about 2,800 to more than 5,000. They were promised plots at Pushpak Nagar and Vadghar beside Panvel, and in Ulwe.",
+"f": "They were Koli, Agri, Karadi and Buddhist, and lived mostly by farming and fishing. Of 100 people asked in six villages, 44 were Agri, 35 Koli and 19 Karadi. The study does not say which village was whose. Kolis who owned little land lost their income, because only land was paid for. The hollow markers show where each village stood.",
+"u": "https://m.thewire.in/article/rights/navi-mumbai-airport-displacement-rehabilitation",
+"w": "The Wire, December 2018",
+"m": [
+[
+"https://uaps2015.popconf.org/papers/151200",
+"Study presented at a population conference, 2015"
+],
+[
+"https://www.pressreader.com/india/business-standard/20191109/281629602085567",
+"Business Standard, November 2019"
+],
+[
+"https://www.freepressjournal.in/mumbai/navi-mumbai-international-airport-cidco-achieves-milestone-as-it-clears-airport-site",
+"Free Press Journal, June 2022"
+]
+]
+}
+]

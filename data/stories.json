@@ -1,0 +1,1425 @@
+[
+{
+"k": "ero",
+"n": "Dharamtar landing",
+"x": 73.02,
+"y": 18.7,
+"s": "Silted by 1964",
+"t": "The pier of 1868 went out of use because sand silted up the landing. A newer one, of 1926, stands on the Pen side. The creek below stayed open to boats of about 60 tons at any tide.",
+"u": "https://archive.org/details/dli.csl.3270",
+"w": "Kolaba District Gazetteer, 1964"
+},
+{
+"k": "ero",
+"n": "Nagothana port",
+"x": 73.125,
+"y": 18.55,
+"s": "Silted by 1964",
+"t": "One of the old ports the gazetteer lists as filled with sediment. Boats of 15 tons could still reach it at ordinary high tides, and 25 tons at spring tides. Most took two tides to get there. The place on this map is approximate.",
+"u": "https://archive.org/details/dli.csl.3270",
+"w": "Kolaba District Gazetteer, 1964"
+},
+{
+"k": "ero",
+"n": "Revdanda harbour",
+"x": 72.935,
+"y": 18.548,
+"s": "Silted, since about 1900",
+"t": "A harbour of note when the Portuguese came in the 16th century. The gazetteer says silt blocked it, and that its trade shrank from the start of the 20th century. By 1964 small cargo boats and country craft could enter in the fair season only.",
+"u": "https://archive.org/details/dli.csl.3270",
+"w": "Kolaba District Gazetteer, 1964"
+},
+{
+"k": "ero",
+"n": "Alibag harbour",
+"x": 72.868,
+"y": 18.636,
+"s": "Silted by 1964",
+"t": "Sand banks moved across the mouth of the Sakhar creek, and the old channel under the wall of Kolaba fort slowly silted. The creek was nearly dry at low tide, and took boats of about six tons at high tide.",
+"u": "https://archive.org/details/dli.csl.3270",
+"w": "Kolaba District Gazetteer, 1964"
+},
+{
+"k": "ero",
+"n": "Pen creek at Antore",
+"x": 73.0785,
+"y": 18.7559,
+"s": "Silting, 1984 to 2021",
+"t": "Boats once came up the Bhogavati creek to this jetty, the port for Pen. On a spring tide it could carry forty tons. By 1964 it had filled with sediment, and the port at Dharamtar and better roads took its trade. In satellite pictures the creek from just below here up to Pen covers about a third less than in 1984 or soon after: 0.31 sq km then, 0.20 in 2021. The pictures cannot say how much of that is silt, mangrove or filling, and the creek here is only one or two dots wide.",
+"u": "https://www.mmrhcs.org.in/images/Location_PDFS/102-493-PN-Antore-01-Antore_Jetty.pdf",
+"w": "Antore jetty, heritage listing, 2010",
+"f": "Pen’s koliwada is up this creek. In 2016 it had 1,042 fishing people. In February 2026, residents of Pen said soil and rubble were being dumped in the river to build on.",
+"m": [
+[
+"https://global-surface-water.appspot.com/",
+"Global Surface Water, measured for this map"
+],
+[
+"https://archive.org/details/dli.csl.3270",
+"Kolaba District Gazetteer, 1964"
+],
+[
+"https://krushival.in/pen-in-danger-illegal-filling-in-bhogawati-riverbed/",
+"Krushival, in Marathi, February 2026"
+]
+]
+},
+{
+"k": "ero",
+"n": "Dharamtar Creek",
+"x": 73.0,
+"y": 18.775,
+"s": "Silting, studied 1976–77",
+"t": "A study of the currents found that silting was not very high here, because the strong tides flush the creek quickly. The reaches further south looked more likely to silt up. Between 1984 or soon after and 2021, Dharamtar Creek and the Amba lost 2.7 sq km of water along their banks and gained 1.9.",
+"u": "https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/454030",
+"w": "Swamy, Kolhatkar and Fernandes, 1980",
+"m": [
+[
+"https://global-surface-water.appspot.com/",
+"Global Surface Water, measured for this map"
+]
+]
+},
+{
+"k": "ero",
+"n": "Machhimar Nagar sea wall",
+"x": 72.8185,
+"y": 18.9118,
+"s": "Wall, March 2026",
+"t": "A 420 m wall at Machhimar Nagar 5, Cuffe Parade. Residents of the towers nearby protested that it helps people settle on the shore, and asked for tetrapods instead. The Maritime Board says its slope prevents that.",
+"u": "https://www.freepressjournal.in/mumbai/clash-erupts-between-cuffe-parade-residents-and-fishermen-community-during-protest-meet-over-sea-wall-at-machimar-nagar",
+"w": "Free Press Journal, March 2026",
+"f": "A resident of the fishing colony said the wall is needed because the sea comes into their houses in the rains."
+},
+{
+"k": "ero",
+"n": "Marine Drive tetrapods",
+"x": 72.8212,
+"y": 18.9435,
+"s": "Tetrapods, November 2024",
+"t": "13,000 new tetrapods of 2 to 2.5 tonnes each, along about 1.4 km. The old ones were moved for the coastal road and were too worn to go back. Reports disagree on how old those were: the 1960s, or the late 1990s.",
+"u": "https://www.lokmattimes.com/mumbai/mumbai-13000-new-tetrapods-installed-on-marine-drive-as-part-of-coastal-road-project-a505",
+"w": "Lokmat Times, November 2024"
+},
+{
+"k": "ero",
+"n": "Bandra Fort sea wall",
+"x": 72.8188,
+"y": 19.0418,
+"s": "Repair cleared, September 2026",
+"t": "About 370 m of shore is to be rebuilt with two-tonne tetrapods over stone. The old wall had lost stones, and waves had dug hollows under the promenade.",
+"u": "https://www.freepressjournal.in/mumbai/bandra-fort-to-get-coastal-safety-upgrade-as-mmb-receives-crz-clearance-for-seawall-strengthening-watch-deck",
+"w": "Free Press Journal, September 2026"
+},
+{
+"k": "ero",
+"n": "Bandstand and Carter Road",
+"x": 72.8212,
+"y": 19.0615,
+"s": "Tetrapods, March 2021",
+"t": "Tetrapods removed from Haji Ali for the coastal road were brought here. The Maritime Board said high tides were damaging the promenade. Residents said they were dumped in heaps, not laid.",
+"u": "https://www.freepressjournal.in/mumbai/maritime-board-relocates-tetrapod-rocks-from-haji-ali-to-bandra",
+"w": "Free Press Journal, March 2021"
+},
+{
+"k": "ero",
+"n": "Ganesh Nagar, Bandstand",
+"x": 72.8186,
+"y": 19.0478,
+"s": "Waves reach homes, June 2024",
+"t": "Families living on the rocks built their own cement platforms, around 2016, to break the waves before their doors.",
+"u": "https://citizenmatters.in/?p=60381",
+"w": "Citizen Matters, June 2024"
+},
+{
+"k": "ero",
+"n": "Dadar and Prabhadevi beach",
+"x": 72.8305,
+"y": 19.0215,
+"s": "Erosion",
+"t": "Much of this 2.3 km beach has washed away, say the architects of a plan to rebuild it. Some owners dumped boulders to guard their walls. The state’s 2017 shoreline plan puts Dadar, Mahim, Versova and Priyadarshini Park at major risk, and Girgaum, Aksa and Gorai at minor risk, says a later review.",
+"u": "https://pkdas.com/dadar-prabhadevi-chowpatty-beach-nourishment-plan-mumbai-project-70-3-46.php",
+"w": "P K Das and Associates"
+},
+{
+"k": "ero",
+"n": "Versova beach wall",
+"x": 72.8125,
+"y": 19.1295,
+"s": "Wall stopped, January 2020",
+"t": "Work on a wall along 1.5 km of beach was paused after residents and activists protested. One said tetrapods already covered half the beach. Olive ridley turtles nest here. The builders said the wall was needed against high tides.",
+"u": "https://www.freepressjournal.in/mumbai/work-on-versova-beach-bund-wall-on-halt-after-greens-residents-protest",
+"w": "Free Press Journal, January 2020"
+},
+{
+"k": "ero",
+"n": "Erangal, Silver and Dana Pani",
+"x": 72.7865,
+"y": 19.158,
+"s": "Walls approved, March 2023",
+"t": "Walls for three beaches on Madh island. At Erangal the aim was to protect a stretch where villagers have built houses. Environmentalists said walls would make the beaches wash away faster.",
+"u": "https://www.freepressjournal.in/mumbai/mumbai-mmbs-proposal-to-construct-protection-walls-at-3-beaches-upsets-environmentalists",
+"w": "Free Press Journal, April 2023"
+},
+{
+"k": "ero",
+"n": "Aksa beach wall",
+"x": 72.795,
+"y": 19.176,
+"s": "Built, part to be removed",
+"t": "A 600 m wall and promenade. Parts had caved in by July 2024. In September 2025 the green tribunal ruled that the wall could stay but the promenade went beyond its permission, and must go within two months. Whether it has gone was not checked.",
+"u": "https://future.indiankanoon.org/doc/171578331/",
+"w": "National Green Tribunal, September 2025"
+},
+{
+"k": "ero",
+"n": "Uttan breakwater",
+"x": 72.7835,
+"y": 19.2815,
+"s": "Disputed, July 2024",
+"t": "An embankment in the sea off Uttan. A local legislator asked for it to be cancelled.",
+"u": "https://www.freepressjournal.in/mumbai/mira-bhayandar-shiv-sena-mla-pratap-sarnaik-opposes-offshore-breakwater-project-at-uttan-citing-local-concerns",
+"w": "Free Press Journal, July 2024",
+"f": "People said it could get in the way of drying fish and anchoring boats, and that nobody asked them. A fishing leader wanted experts to weigh it up rather than drop it, as such walls also protect the village."
+},
+{
+"k": "ero",
+"n": "Colaba wall",
+"x": 72.8142,
+"y": 18.9045,
+"s": "Allowed by the court, February 2025",
+"t": "A wall to stop waves eating into the edge of the Colaba sewage plant. The Bombay High Court allowed it, with conditions for the environment.",
+"u": "https://www.magzter.com/nb/stories/newspaper/Hindustan-Times-Mumbai/ANTIEROSION-BUND-AT-COLABA-GETS-HC-NOD",
+"w": "Hindustan Times, February 2025"
+},
+{
+"k": "ero",
+"n": "Vasai shore, Pachubunder",
+"x": 72.801,
+"y": 19.333,
+"s": "Walls planned, November 2026",
+"t": "Pachubunder, Rangaon, Bhuigaon and Navapur in Vasai are among 11 places in Palghar district due for sea walls. The report says the danger to homes is worst at monsoon high tides.",
+"u": "https://www.aaplamahanagar.com/mahamumbai/palghar/vasai-palghar-coastal-protection-11-sea-erosion-bunds/1027349/",
+"w": "Aapla Mahanagar, in Marathi, November 2026"
+},
+{
+"k": "rock",
+"n": "Gilbert Hill",
+"x": 72.8401,
+"y": 19.1206,
+"s": "About 61 million years old",
+"t": "A 60 m stump of basalt in tall columns, which formed as the rock cooled and cracked. It is among the last of the Deccan eruptions, millions of years younger than the lavas of the Western Ghats.",
+"u": "https://www.mantleplumes.org/WebDocuments/Pande2017b.pdf",
+"w": "Pande and others, 2017"
+},
+{
+"k": "rock",
+"n": "Jogeshwari",
+"x": 72.848,
+"y": 19.136,
+"s": "About 64.5 million years old",
+"t": "The oldest dated lava in the city. The Amboli quarry nearby showed mud and ash laid down between eruptions, until it was destroyed.",
+"u": "https://www.mantleplumes.org/WebDocuments/Pande2017b.pdf",
+"w": "Pande and others, 2017"
+},
+{
+"k": "rock",
+"n": "Powai and Ghatkopar hills",
+"x": 72.9194,
+"y": 19.1403,
+"s": "About 62.4 million years old",
+"t": "A pile of lava flows that now leans towards the sea at about 17 degrees. The bottom and the top of the hill at Powai gave the same age.",
+"u": "https://www.mantleplumes.org/WebDocuments/Pande2017b.pdf",
+"w": "Pande and others, 2017"
+},
+{
+"k": "rock",
+"n": "Saki Naka",
+"x": 72.887,
+"y": 19.103,
+"s": "About 62 million years old",
+"t": "Trachyte, a paler lava rich in silica, laced with veins of basalt. Building has covered most of it.",
+"u": "https://www.mantleplumes.org/WebDocuments/zellmeretal2012-mumbai.pdf",
+"w": "Zellmer and others, 2012"
+},
+{
+"k": "rock",
+"n": "Manori and Gorai",
+"x": 72.7815,
+"y": 19.212,
+"s": "About 61 million years old",
+"t": "Trachyte in columns on the shore, with lumps of dark basalt caught inside. It cooled underground and was later laid bare.",
+"u": "https://www.mantleplumes.org/WebDocuments/zellmeretal2012-mumbai.pdf",
+"w": "Zellmer and others, 2012"
+},
+{
+"k": "rock",
+"n": "Dongri and Uttan",
+"x": 72.7975,
+"y": 19.284,
+"s": "About 63 million years old",
+"t": "Rhyolite lava more than 70 m thick, over thin beds of shale from an old lagoon. The ash here came from eruptions that met water. The islets off Uttan are made of it too.",
+"u": "https://www.mantleplumes.org/WebDocuments/sheth&pande2014.pdf",
+"w": "Sheth and Pande, 2014"
+},
+{
+"k": "rock",
+"n": "Worli",
+"x": 72.8165,
+"y": 19.008,
+"s": "Between eruptions",
+"t": "Beds of mud and ash laid down in a quiet lagoon between lava flows. A fossil frog was found in them.",
+"u": "https://www.mantleplumes.org/WebDocuments/sheth&pande2014.pdf",
+"w": "Sheth and Pande, 2014"
+},
+{
+"k": "rock",
+"n": "Bandra",
+"x": 72.8345,
+"y": 19.0535,
+"s": "Between eruptions",
+"t": "A tunnel here went through black shale about 150 m thick. It takes a long quiet spell to lay down that much mud.",
+"u": "https://www.mantleplumes.org/WebDocuments/sheth&pande2014.pdf",
+"w": "Sheth and Pande, 2014"
+},
+{
+"k": "rock",
+"n": "Madh beach rock",
+"x": 72.7925,
+"y": 19.1425,
+"s": "A few thousand years old",
+"t": "Shell and sand cemented into stone, called karal, lies a few hundred metres inland. It marks a time 3,000 to 4,000 years ago when the sea stood about 2 m higher.",
+"u": "https://suvratk.blogspot.com/2019/02/the-geology-of-mumbai.html",
+"w": "Suvrat Kher, Rapid Uplift, 2019"
+},
+{
+"k": "rock",
+"n": "Metro tunnel, Siddhivinayak",
+"x": 72.8303,
+"y": 19.0169,
+"s": "Under the city",
+"t": "The metro tunnels here run mostly through hard basalt, with softer bands of ash and broken lava. Beds of mud turn up only now and then.",
+"u": "https://suvratk.blogspot.com/2019/02/the-geology-of-mumbai.html",
+"w": "Suvrat Kher, Rapid Uplift, 2019"
+},
+{
+"k": "rock",
+"n": "Thane Creek",
+"x": 72.968,
+"y": 19.105,
+"s": "About 10,000 years old",
+"t": "A river valley that the sea drowned. In the ice age the sea was about 100 m lower and the shore lay far to the west. It began to rise 15,000 to 12,000 years ago.",
+"u": "https://suvratk.blogspot.com/2019/02/the-geology-of-mumbai.html",
+"w": "Suvrat Kher, Rapid Uplift, 2019"
+},
+{
+"k": "rock",
+"n": "Where the lavas bend",
+"x": 73.098,
+"y": 19.03,
+"s": "The Panvel flexure",
+"t": "East of here the lava lies flat. From about Panvel to the sea it bends down to the west. The bend formed about 62.5 million years ago, as the land that is now the Seychelles pulled away.",
+"u": "https://www.mantleplumes.org/WebDocuments/Pande2017b.pdf",
+"w": "Pande and others, 2017"
+},
+{
+"k": "sea",
+"n": "Harbour shipping channel",
+"x": 72.862,
+"y": 18.905,
+"s": "Dredged",
+"t": "The deep channel to both ports is given as 33.5 km long and dredged to 13.1 to 14.2 m, in a plan to go to 15.9 m that used a survey of 2015. It meant digging out 35 million cubic metres. About 6 million settle back every year.",
+"u": "https://mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2019-07/Final_Executive_Summary_JNPT.pdf",
+"w": "Jawaharlal Nehru Port, summary for the public hearing",
+"f": "The summary covers sea life but says nothing about fishing."
+},
+{
+"k": "sea",
+"n": "Harbour bed",
+"x": 72.885,
+"y": 18.935,
+"s": "Surveyed in the 1980s",
+"t": "Up to 16 m of soft clay lies over broken basalt. Under the mud are buried channels, sand and pockets of gas. The survey went from bare mudflats to about 14 m of water.",
+"u": "https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/454524",
+"w": "Almeida and others, 1989"
+},
+{
+"k": "sea",
+"n": "Gas under the mud",
+"x": 72.6,
+"y": 18.97,
+"s": "Surveyed in 1980",
+"t": "25 to 35 m of clay covers the seabed off Bombay. Where the water is 22 to 30 m deep, and again at 50 m, sound pictures show gas rising inside the clay. The marker shows the depth, not the exact place.",
+"u": "https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/454012",
+"w": "Siddiquie and others, 1980"
+},
+{
+"k": "sea",
+"n": "Undersea internet cables",
+"x": 72.788,
+"y": 19.128,
+"s": "Versova",
+"t": "At least 13 of India’s 18 international cables come ashore within 6 km of each other here. Their routes are not drawn, because no open map of them was read.",
+"u": "https://www.freepressjournal.in/tech/95-of-indias-international-data-passes-through-one-mumbai-beach-can-the-country-fix-its-undersea-vulnerability",
+"w": "Free Press Journal, September 2026",
+"f": "Around the world, fishing gear and anchors are among the main causes of cable damage."
+},
+{
+"k": "sea",
+"n": "Worli artificial reef",
+"x": 72.8065,
+"y": 19.017,
+"s": "Placed in March 2024",
+"t": "210 reef units were set on the seabed near Worli Koliwada, about 500 m from the coastal road, to bring fish back.",
+"u": "https://www.mumbailive.com/en/environment/210-artificial-reefs-installed-near-in-mumbai's-koliwada-83229",
+"w": "Mumbai Live, March 2024",
+"f": "Fishers of Worli, whose catch and income had been falling, helped the team put them in."
+},
+{
+"k": "sea",
+"n": "A charted wreck",
+"x": 72.8633,
+"y": 18.8952,
+"s": "Notice of 2022",
+"t": "Ships were told in November 2022 to mark a wreck at this exact spot, in the way into the harbour. The notice does not name the ship.",
+"u": "https://hydrobharat.gov.in/wp-content/uploads/notices/2022/107.pdf",
+"w": "National Hydrographic Office, notice 107 of 2022"
+},
+{
+"k": "sea",
+"n": "Prongs Reef",
+"x": 72.8043,
+"y": 18.8887,
+"s": "Reef and lighthouse",
+"t": "Rocks running out from the tip of Colaba. Near here on 7 August 2010 the ships MSC Chitra and Khalijia 3 collided, and about 400 tonnes of oil spilled.",
+"u": "https://oldphotosbombay.blogspot.com/2024/08/mumbai-harbour-graveyard-for-major.html",
+"w": "Shivam Sargam, on Old Photos Bombay"
+},
+{
+"k": "sea",
+"n": "Butcher Island oil pipes",
+"x": 72.9068,
+"y": 18.9535,
+"s": "Jawahar Dweep",
+"t": "Pipes under the harbour bring crude oil and fuel ashore from the tanker berths. The largest is 42 inches across.",
+"u": "https://sagarmala.gov.in/sites/default/files/8.Final_Master_Plan_MbPT.pdf",
+"w": "Mumbai Port master plan"
+},
+{
+"k": "fish",
+"n": "Uran’s fish, Mora",
+"x": 72.9293,
+"y": 18.9105,
+"s": "31 species, April 2009 to March 2011",
+"t": "Fish were collected every month from the nets at two landing places, Mora and Karanja. The list is for both together. Often seen: ribbonfish, croaker, dhoma, gold-spotted anchovy, striped mullet, catfish, tiger fish and mudskipper. Also Bombay duck, hilsa, black and silver pomfret, Indian mackerel, Indian salmon, sea bass, dog shark, moray and conger eel. Rare: two stingrays and the spotted green puffer.",
+"f": "The study says the catch was still good but falling as the coast grew more polluted, and that fishers were looking for other work. It gives no catch figures.",
+"u": "http://irjs.info/",
+"w": "Prabhakar R. Pawar, International Multidisciplinary Research Journal, 2011, pages 8 to 11"
+},
+{
+"k": "fish",
+"n": "Uran’s fish, Karanja",
+"x": 72.9445,
+"y": 18.8505,
+"s": "31 species, April 2009 to March 2011",
+"t": "Fish were collected every month from the nets at two landing places, Mora and Karanja. The list is for both together. Often seen: ribbonfish, croaker, dhoma, gold-spotted anchovy, striped mullet, catfish, tiger fish and mudskipper. Also Bombay duck, hilsa, black and silver pomfret, Indian mackerel, Indian salmon, sea bass, dog shark, moray and conger eel. Rare: two stingrays and the spotted green puffer.",
+"f": "The study says the catch was still good but falling as the coast grew more polluted, and that fishers were looking for other work. It gives no catch figures.",
+"u": "http://irjs.info/",
+"w": "Prabhakar R. Pawar, International Multidisciplinary Research Journal, 2011, pages 8 to 11"
+},
+{
+"k": "fish",
+"n": "Thane Creek’s fish",
+"x": 72.975,
+"y": 19.135,
+"s": "67 species, reported in 2002",
+"t": "An earlier study by Rathod and others listed 67 kinds of fish in the creek. It said factory waste, sewage, filling, sand dredging and the loss of mangroves had cut fish over about twenty years. Read here through the Uran study, not in the original.",
+"u": "http://irjs.info/",
+"w": "Prabhakar R. Pawar, International Multidisciplinary Research Journal, 2011, pages 8 to 11"
+},
+{
+"k": "ero",
+"n": "Narpad sea wall",
+"x": 72.7215,
+"y": 20.017,
+"s": "Wall planned, November 2026",
+"t": "Narpad is among 11 places in Palghar district due for sea walls. Objections were cleared, and technical and money approvals were still to come.",
+"u": "https://www.aaplamahanagar.com/mahamumbai/palghar/vasai-palghar-coastal-protection-11-sea-erosion-bunds/1027349/",
+"w": "Aapla Mahanagar, in Marathi, November 2026"
+},
+{
+"k": "ero",
+"n": "Agar sea wall",
+"x": 72.7225,
+"y": 20.004,
+"s": "Wall planned, November 2026",
+"t": "Agar is among 11 places in Palghar district due for sea walls. Objections were cleared, and technical and money approvals were still to come.",
+"u": "https://www.aaplamahanagar.com/mahamumbai/palghar/vasai-palghar-coastal-protection-11-sea-erosion-bunds/1027349/",
+"w": "Aapla Mahanagar, in Marathi, November 2026"
+},
+{
+"k": "ero",
+"n": "Dahanu sea wall",
+"x": 72.7205,
+"y": 19.976,
+"s": "Wall planned, November 2026",
+"t": "Dahanu is among 11 places in Palghar district due for sea walls. Objections were cleared, and technical and money approvals were still to come.",
+"u": "https://www.aaplamahanagar.com/mahamumbai/palghar/vasai-palghar-coastal-protection-11-sea-erosion-bunds/1027349/",
+"w": "Aapla Mahanagar, in Marathi, November 2026"
+},
+{
+"k": "ero",
+"n": "Tadiyale sea wall",
+"x": 72.706,
+"y": 19.965,
+"s": "Wall planned, November 2026",
+"t": "Tadiyale is among 11 places in Palghar district due for sea walls. Objections were cleared, and technical and money approvals were still to come.",
+"u": "https://www.aaplamahanagar.com/mahamumbai/palghar/vasai-palghar-coastal-protection-11-sea-erosion-bunds/1027349/",
+"w": "Aapla Mahanagar, in Marathi, November 2026"
+},
+{
+"k": "ero",
+"n": "Gungwada sea wall",
+"x": 72.692,
+"y": 19.957,
+"s": "Wall planned, November 2026",
+"t": "Gungwada is among 11 places in Palghar district due for sea walls. Objections were cleared, and technical and money approvals were still to come.",
+"u": "https://www.aaplamahanagar.com/mahamumbai/palghar/vasai-palghar-coastal-protection-11-sea-erosion-bunds/1027349/",
+"w": "Aapla Mahanagar, in Marathi, November 2026"
+},
+{
+"k": "ero",
+"n": "Satpati sea wall",
+"x": 72.699,
+"y": 19.7235,
+"s": "Wall planned, November 2026",
+"t": "Satpati is among 11 places in Palghar district due for sea walls. Objections were cleared, and technical and money approvals were still to come.",
+"u": "https://www.aaplamahanagar.com/mahamumbai/palghar/vasai-palghar-coastal-protection-11-sea-erosion-bunds/1027349/",
+"w": "Aapla Mahanagar, in Marathi, November 2026"
+},
+{
+"k": "ero",
+"n": "Kelwa sea wall",
+"x": 72.7345,
+"y": 19.612,
+"s": "Wall planned, November 2026",
+"t": "Kelwa is among 11 places in Palghar district due for sea walls. Objections were cleared, and technical and money approvals were still to come.",
+"u": "https://www.aaplamahanagar.com/mahamumbai/palghar/vasai-palghar-coastal-protection-11-sea-erosion-bunds/1027349/",
+"w": "Aapla Mahanagar, in Marathi, November 2026"
+},
+{
+"k": "cli",
+"n": "Tide gauge, Apollo Bandar",
+"x": 72.8347,
+"y": 18.9225,
+"s": "Sea level since 1878",
+"t": "The harbour’s gauge has kept a record since 1878, with some gaps. To 1994 it showed the sea rising by about 0.8 mm a year. A study of 1987 to 2021 found a total rise of 4.4 cm, the most of 15 Indian coastal cities. The spring tide here is about 3.6 m from low to high.",
+"u": "https://psmsl.org/data/obtaining/stations/43.php",
+"w": "Permanent Service for Mean Sea Level",
+"m": [
+[
+"https://science.thewire.in/environment/indian-coast-sea-level-rise-tide-gauge-satellite-altimetry-complexity/",
+"The Wire Science, 2020"
+],
+[
+"https://www.lokmattimes.com/mumbai/mumbai-records-highest-sea-level-rise-of-444-cm-among-15-indian-coastal-cities-says-cstep-report-a505",
+"Lokmat Times on the CSTEP study, 2024"
+]
+]
+},
+{
+"k": "cli",
+"n": "Cyclone Phyan",
+"x": 72.853,
+"y": 18.76,
+"s": "11 November 2009",
+"t": "It came ashore between Alibag and Mumbai. The marker shows the general area.",
+"u": "https://en.wikipedia.org/wiki/Cyclone_Phyan",
+"w": "Cyclone Phyan, Wikipedia",
+"f": "34 fishermen from Maharashtra were missing a month later, the government told Parliament.",
+"m": [
+[
+"https://eparlib.nic.in/bitstream/123456789/654094/1/79783.pdf",
+"Reply in Parliament, 15 December 2009"
+]
+]
+},
+{
+"k": "cli",
+"n": "Cyclone Nisarga",
+"x": 72.868,
+"y": 18.605,
+"s": "3 June 2020",
+"t": "It came ashore near Alibag just after noon, with winds of up to 110 km an hour. Six people died in Maharashtra. The marker shows the general area.",
+"u": "https://en.wikipedia.org/wiki/Cyclone_Nisarga",
+"w": "Cyclone Nisarga, Wikipedia"
+},
+{
+"k": "cli",
+"n": "Cyclone Tauktae",
+"x": 72.7,
+"y": 18.93,
+"s": "17 May 2021",
+"t": "It passed offshore. Mumbai had gusts of about 110 km an hour, and the Santacruz gauge read 230 mm of rain on the morning after. Barge P305 sank near the Heera oil field, and at least 66 people died.",
+"u": "https://en.wikipedia.org/wiki/Cyclone_Tauktae",
+"w": "Cyclone Tauktae, Wikipedia",
+"f": "At least 1,215 boats and 21,836 nets were damaged across Maharashtra. The state offered Rs 25,000 for a boat fully lost, when a new one can cost lakhs. At Khar Danda as many as 20 small boats sank at the jetty.",
+"m": [
+[
+"https://citizenmatters.in/extreme-weather-a-financial-hazard-for-mumbai-fisherfolk/",
+"Citizen Matters, July 2022"
+],
+[
+"https://www.freepressjournal.in/mumbai/mumbai-fishermen-bear-brunt-of-storm-too-many-lose-fishing-boats",
+"Free Press Journal, May 2021"
+]
+]
+},
+{
+"k": "cli",
+"n": "The 1882 cyclone, a hoax",
+"x": 72.8,
+"y": 18.905,
+"s": "It never happened",
+"t": "Many lists say a cyclone killed 100,000 people in Bombay in June 1882. Weather records of the time show no cyclone that month. A team led by Adam Sobel searched, asked historians, and concluded in 2019 that it never happened.",
+"u": "https://www.theweek.in/news/india/2020/06/05/as-cyclone-nisarga-weakens-remembering-the-hoax-1882-great-bombay-cyclone.amp.html",
+"w": "The Week, June 2020"
+},
+{
+"k": "cli",
+"n": "Rain at Colaba and Santacruz",
+"x": 72.849,
+"y": 19.117,
+"s": "Daily readings since 1901",
+"t": "The wettest day in the record read here is 26 July 2005, when 944 mm fell at Santacruz in 24 hours. The open file splits that storm and shows 461 mm.",
+"u": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+"w": "NOAA, daily station records",
+"m": [
+[
+"https://www.freepressjournal.in/mumbai/mumbai-26-july-2005-floods-when-city-was-submerged-with-944-mm-of-rain-in-24-hours-leaving-914-dead-thousands-displaced",
+"Free Press Journal on 26 July 2005"
+]
+]
+},
+{
+"k": "mov",
+"n": "Chinchpada",
+"x": 73.0914,
+"y": 18.9902,
+"s": "Moved for the airport",
+"t": "People from here were given plots at Vadghar and Karanjade, beside Panvel. In 2021 many had still to build their houses and were living on rent.",
+"f": "The 2011 census counted 512 households. No source found says which community lived here.",
+"u": "https://www.panvelvaibhav.page/2021/03/blog-post_79.html",
+"w": "Panvel Vaibhav, in Marathi, March 2021",
+"m": [
+[
+"https://uaps2015.popconf.org/papers/151200",
+"Study of 2015, for the count"
+]
+]
+},
+{
+"k": "mov",
+"n": "Kopar",
+"x": 73.0832,
+"y": 18.9902,
+"s": "Moved for the airport",
+"t": "People from here were given plots at Vadghar and Karanjade, beside Panvel. In 2021 many had still to build their houses and were living on rent.",
+"f": "The 2011 census counted 494 households. No source found says which community lived here.",
+"u": "https://www.panvelvaibhav.page/2021/03/blog-post_79.html",
+"w": "Panvel Vaibhav, in Marathi, March 2021",
+"m": [
+[
+"https://uaps2015.popconf.org/papers/151200",
+"Study of 2015, for the count"
+]
+]
+},
+{
+"k": "mov",
+"n": "Kolhi",
+"x": 73.0806,
+"y": 18.9895,
+"s": "Moved for the airport",
+"t": "People from here were given plots at Vadghar and Karanjade, beside Panvel. In 2021 many had still to build their houses and were living on rent.",
+"f": "The 2011 census counted 198 households. No source found says which community lived here.",
+"u": "https://www.panvelvaibhav.page/2021/03/blog-post_79.html",
+"w": "Panvel Vaibhav, in Marathi, March 2021",
+"m": [
+[
+"https://uaps2015.popconf.org/papers/151200",
+"Study of 2015, for the count"
+]
+]
+},
+{
+"k": "mov",
+"n": "Vaghivali Wada",
+"x": 73.0572,
+"y": 18.9889,
+"s": "Moved for the airport",
+"t": "It stood where the hill met the creek. The open map lists a new settlement for it at Vadghar, shared with Chinchpada, Kolhi and Kopar.",
+"f": "The 2011 census counted 77 households. No source found says which community lived here.",
+"u": "https://uaps2015.popconf.org/papers/151200",
+"w": "Study of 2015, for the count",
+"m": [
+[
+"https://www.saamana.com/article-on-navi-mumbai-airport-opens-today-amid-ongoing-protest-over-di-ba-patil-name/",
+"Saamana, in Marathi, October 2025"
+]
+]
+},
+{
+"k": "mov",
+"n": "Upper Ovale",
+"x": 73.06,
+"y": 18.982,
+"s": "Moved for the airport",
+"t": "Also written Varche Ovale. It stood by the hill that was blasted for the runways. The place on this map is approximate, and where its people went has not been found.",
+"f": "The 2011 census counted 109 households. No source found says which community lived here.",
+"u": "https://uaps2015.popconf.org/papers/151200",
+"w": "Study of 2015, for the count",
+"m": [
+[
+"https://www.pressreader.com/india/business-standard/20170227/281522225864599",
+"Business Standard, February 2017"
+]
+]
+},
+{
+"k": "mov",
+"n": "Ulwe village",
+"x": 73.0403,
+"y": 18.9869,
+"s": "Moved for the airport",
+"t": "People from here were given plots in Ulwe. In October 2026 they still had no playground, park or open ground for festivals.",
+"f": "The 2011 census counted 524 households. Reports name Koli residents here, but no source found gives the whole village.",
+"u": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i93892-txt-navimumbai-20261025103213",
+"w": "Sakal, in Marathi, October 2026",
+"m": [
+[
+"https://india.mongabay.com/2019/10/sky-bound-navi-mumbai-airport-leaves-project-affected-behind/",
+"Mongabay India, October 2019"
+],
+[
+"https://uaps2015.popconf.org/papers/151200",
+"Study of 2015, for the count"
+]
+]
+},
+{
+"k": "mov",
+"n": "Targhar",
+"x": 73.0389,
+"y": 18.9921,
+"s": "Moved for the airport",
+"t": "People from here were given plots in Ulwe. In October 2026 they still had no playground, park or open ground for festivals.",
+"f": "The 2011 census counted 441 households. No source found says which community lived here.",
+"u": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i93892-txt-navimumbai-20261025103213",
+"w": "Sakal, in Marathi, October 2026",
+"m": [
+[
+"https://uaps2015.popconf.org/papers/151200",
+"Study of 2015, for the count"
+]
+]
+},
+{
+"k": "mov",
+"n": "Kombadbhuje",
+"x": 73.0407,
+"y": 18.9954,
+"s": "Moved for the airport",
+"t": "People from here were given plots in Ulwe. In October 2026 they still had no playground, park or open ground for festivals.",
+"f": "The 2011 census counted 837 households, the most of the ten. No source found says which community lived here.",
+"u": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i93892-txt-navimumbai-20261025103213",
+"w": "Sakal, in Marathi, October 2026",
+"m": [
+[
+"https://uaps2015.popconf.org/papers/151200",
+"Study of 2015, for the count"
+]
+]
+},
+{
+"k": "mov",
+"n": "Ganeshpuri",
+"x": 73.0402,
+"y": 19.0007,
+"s": "Moved for the airport",
+"t": "People from here were given plots in Ulwe. In October 2026 they still had no playground, park or open ground for festivals.",
+"f": "A Koli community lived here, with little land of its own. More than 250 families were said to have lost their living when the river was turned aside. They asked for work and for other waters to fish. The 2011 census counted 510 households.",
+"u": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i93892-txt-navimumbai-20261025103213",
+"w": "Sakal, in Marathi, October 2026",
+"m": [
+[
+"https://m.thewire.in/article/rights/navi-mumbai-airport-displacement-rehabilitation",
+"The Wire, December 2018"
+],
+[
+"https://uaps2015.popconf.org/papers/151200",
+"Study of 2015, for the count"
+]
+]
+},
+{
+"k": "mov",
+"n": "Vaghivali",
+"x": 73.0587,
+"y": 19.009,
+"s": "Moved for the airport",
+"t": "An island village in Panvel Creek, set aside for a park of mangroves to make up for those the airport took. Its people protested for 38 days in early 2020. Where they live now has not been found.",
+"f": "About 500 people lived here in 2013. In 2026 fishers of Vaghivali were among 3,151 who say the airport bridges harmed their fishing. No source found says which community lived here.",
+"u": "https://www.downtoearth.org.in/environment/turbulence-ahead-42006",
+"w": "Down To Earth, August 2013",
+"m": [
+[
+"https://www.landconflictwatch.org/conflicts/cidco-demolishes-25-houses-to-clear-area-for-navi-mumbai-international-airport",
+"Land Conflict Watch"
+],
+[
+"https://remumbai.in/2026/11/02/navi-mumbai-airport-works-hc-orders-assessment-of-livelihood-losses-of-3151-fishermen/",
+"Re-mumbai, November 2026"
+]
+]
+},
+{
+"k": "agr",
+"n": "Pen’s salt works",
+"x": 73.0436,
+"y": 18.7481,
+"s": "Vashi, 1880s to 1920s",
+"t": "About 34 salt works lay around Pen, with 4,614 pans over 1,572 acres. In 1880–81 they made some 22,000 tons. Vashi was one of the main salt villages.",
+"f": "350 people owned the pans and let them to Agris, who gave up a quarter to a half of the salt as rent. A strike of peasants at Vashi ran from 1922 to 1925.",
+"u": "https://archive.org/details/dli.csl.3270",
+"w": "Kolaba District Gazetteer, 1964",
+"m": [
+[
+"https://ebin.pub/the-agaris-of-north-west-maharashtra-an-ethnographic-study.html",
+"Sai Thakur, The Agaris of North-West Maharashtra, thesis, IIT Bombay, 2007"
+]
+]
+},
+{
+"k": "agr",
+"n": "Bori and Shirki pans",
+"x": 73.0393,
+"y": 18.7313,
+"s": "Nearly gone, March 2023",
+"t": "The salt pans here fell from 100 to 150 down to 10 or 15. Land went for widening the Goa highway, and families also blame factory water.",
+"f": "The report calls the salt makers Agri Koli, taking the two together. One family had worked the pans for four generations. Many of today’s workers come from elsewhere.",
+"u": "https://agrowon.esakal.com/agriculture-latest-news/pens-mithagars-on-the-verge-of-extinction",
+"w": "Agrowon, in Marathi, March 2023",
+"m": []
+},
+{
+"k": "agr",
+"n": "Uran’s salt pans",
+"x": 72.962,
+"y": 18.874,
+"s": "Drawn on the map of 1970",
+"t": "The Survey of India sheet of 1970 shows salt pans all around Uran, at Bhendkhal, and on both banks of Karanja Creek. In 1958–59 a society of salt makers here had 1,582 members.",
+"f": "Around 1964 salt gave work to about 4,500 people in the district, from January to May. For the rest of the year they farmed. The gazetteer says Agris had done this work from the beginning.",
+"u": "https://archive.org/details/dli.csl.3270",
+"w": "Kolaba District Gazetteer, 1964",
+"m": []
+},
+{
+"k": "agr",
+"n": "Sheva’s salt pans and the port",
+"x": 72.955,
+"y": 18.935,
+"s": "Compensation still asked for, June 2026",
+"t": "About 3,000 acres of salt pans were taken to build the port, salt makers say. In June 2026 they met with fishers and farmers, and warned of a protest because many had still not been paid.",
+"f": "Sheva had a farming hamlet as well as its koliwada. Its 361 families were sent to Bokadvira, while the 256 Koli families went to a camp at Uran. The report does not say how many of the farmers or salt makers were Agri.",
+"u": "https://www.saamana.com/%E0%A4%9C%E0%A5%87%E0%A4%8F%E0%A4%A8%E0%A4%AA%E0%A5%80%E0%A4%8F-%E0%A4%B8%E0%A4%BF%E0%A4%A1%E0%A4%95%E0%A5%8B-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AA%E0%A4%97%E0%A5%8D/",
+"w": "Saamana, in Marathi, June 2026",
+"m": [
+[
+"https://tribe.article-14.com/post/land-taken-away-39-years-ago-for-india-s-second-largest-port-fisherfolk-farmers-stuck-in-derelict-transit-camp--674fc4dbd8222",
+"Article 14, on the two hamlets"
+]
+]
+},
+{
+"k": "agr",
+"n": "Bhendkhal",
+"x": 72.9844,
+"y": 18.8818,
+"s": "A strike, 1939 to 1943",
+"t": "A peasants’ strike ran here for about four years. A study of the Agri lists it with those of Vashi, near Pen, and Chari, near Alibag.",
+"f": "What the strikers of Bhendkhal asked for has not been read yet.",
+"u": "https://ebin.pub/the-agaris-of-north-west-maharashtra-an-ethnographic-study.html",
+"w": "Sai Thakur, The Agaris of North-West Maharashtra, thesis, IIT Bombay, 2007",
+"m": []
+},
+{
+"k": "agr",
+"n": "Chirner, farming the salt marsh",
+"x": 73.0506,
+"y": 18.8742,
+"s": "Studied in the 2000s",
+"t": "Banks and sluice gates keep the tide off the rice land and let the rain out. The village chose a kharpatil to watch the banks at high tides. Groups of neighbours, called jol, handa and majat, did the work together.",
+"f": "An Agri village, studied for a thesis. People also fished the creeks to add to the rice. In the 2000s it was one of 29 villages facing a special economic zone.",
+"u": "https://ebin.pub/the-agaris-of-north-west-maharashtra-an-ethnographic-study.html",
+"w": "Sai Thakur, The Agaris of North-West Maharashtra, thesis, IIT Bombay, 2007",
+"m": []
+},
+{
+"k": "agr",
+"n": "Jasai, January 1984",
+"x": 73.0188,
+"y": 18.9318,
+"s": "Five killed",
+"t": "For New Bombay the state took about 19,000 hectares from 95 villages between 1966 and 1984. In January 1984 protests for a fair price ended with five farmers dead.",
+"f": "A study says all five were Agri. The state then agreed to give back 12.5% of the land, developed, to those who had lost it. The movement was led by D. B. Patil, born at Jasai, whose name people want for the airport. A memorial day is held here each January.",
+"u": "https://ebin.pub/the-agaris-of-north-west-maharashtra-an-ethnographic-study.html",
+"w": "Sai Thakur, The Agaris of North-West Maharashtra, thesis, IIT Bombay, 2007",
+"m": [
+[
+"https://www.prashantthakur.in/news/hutatma-din-the-35th-year-of-this-glorious-and-brave-battle-was-celebrated-at-jassai/",
+"Memorial day at Jasai, 2019"
+],
+[
+"https://www.freepressjournal.in/mumbai/navi-mumbai-airport-named-after-loknete-db-patil-why-he-holds-a-special-place-in-maharashtras-history",
+"Free Press Journal, October 2025"
+]
+]
+},
+{
+"k": "agr",
+"n": "Chari",
+"x": 72.9719,
+"y": 18.7016,
+"s": "A strike, 1933 to 1939",
+"t": "Tenants of about 25 villages stopped farming for the khots, the landlords’ agents, for some six years. It helped bring the law that protects tenants. Narayan Nagu Patil led it, and Dr B. R. Ambedkar supported it.",
+"f": "A study of the Agri counts it among the peasant strikes of the region. The report used here does not name the tenants’ community.",
+"u": "https://marathi.thewire.in/a-farmers-agitation-lasting-for-6-years/",
+"w": "The Wire, in Marathi",
+"m": [
+[
+"https://ebin.pub/the-agaris-of-north-west-maharashtra-an-ethnographic-study.html",
+"Sai Thakur, The Agaris of North-West Maharashtra, thesis, IIT Bombay, 2007"
+]
+]
+},
+{
+"k": "agr",
+"n": "Alibag’s salt land",
+"x": 73.0062,
+"y": 18.6921,
+"s": "From salt to rice, 1874",
+"t": "All the salt works of Alibag and Roha were closed in 1874. Most of those in Alibag became rice fields. The marker shows the creek side near Shahabaj, not one salt work.",
+"f": "The gazetteer says no farmers of the district were better at salt-land rice than the Agri, who lived mostly along the creeks of Alibag and Pen.",
+"u": "https://archive.org/details/dli.csl.3270",
+"w": "Kolaba District Gazetteer, 1964",
+"m": []
+},
+{
+"k": "agr",
+"n": "Elephanta",
+"x": 72.9345,
+"y": 18.9655,
+"s": "Around 1964",
+"t": "Agris were most of the people on the island, says the gazetteer. The others were Parsis and Gujaratis.",
+"f": "What the people of the island call themselves today has not been checked.",
+"u": "https://archive.org/details/dli.csl.3270",
+"w": "Kolaba District Gazetteer, 1964",
+"m": []
+},
+{
+"k": "agr",
+"n": "Agripada",
+"x": 72.8251,
+"y": 18.975,
+"s": "A name that stayed",
+"t": "The name keeps the memory of Agri hamlets that stood here. The city’s Improvement Trust took the land and scattered them between 1904 and 1917.",
+"f": "",
+"u": "https://ebin.pub/the-agaris-of-north-west-maharashtra-an-ethnographic-study.html",
+"w": "Sai Thakur, The Agaris of North-West Maharashtra, thesis, IIT Bombay, 2007",
+"m": []
+},
+{
+"k": "agr",
+"n": "Goddev, Bhayander",
+"x": 72.8561,
+"y": 19.3004,
+"s": "Salt and rice, then buildings",
+"t": "Bhayander and Mira Road were once a group of Agri villages with salt pans and rice fields, says a report of 2012. Pink on the map shows the pans that are left.",
+"f": "Many families sold their land as the suburb grew, and put the money into building or small shops.",
+"u": "https://www.dnaindia.com/mumbai/report-meteoric-rise-of-the-agri-community-1645683",
+"w": "DNA, February 2012",
+"m": []
+},
+{
+"k": "agr",
+"n": "Bhandup’s salt pans",
+"x": 72.95,
+"y": 19.137,
+"s": "Worked by people from elsewhere",
+"t": "Only a few plots are still worked. The leases from British times ran out, and much of this land has been given for housing.",
+"f": "The reports used here name no Agri among today’s workers. One worker was the fourth generation of a family from Daman. Others come from Dahanu and south Gujarat after Diwali and leave before the rains, for about Rs 7,000 a month in 2019.",
+"u": "https://www.adaniwatch.org/adani_s_mumbai_apartment_project_to_obliterate_an_ancient_livelihood",
+"w": "Adani Watch",
+"m": [
+[
+"https://www.downtoearth.org.in/environment/salt-rush-63111",
+"Down To Earth, February 2019"
+]
+]
+},
+{
+"k": "eat",
+"n": "Mast Malwani, Lalbaug",
+"x": 72.8379,
+"y": 18.9949,
+"s": "Malvani, Jeejeebhoy Lane",
+"t": "Fried surmai, prawns and rice bhakri, across from the income tax office. Its name is also written Mast Malvani.",
+"f": "",
+"u": "https://restaurant-guru.in/Mast-Malwani-Mumbai",
+"w": "Restaurant Guru",
+"m": []
+},
+{
+"k": "eat",
+"n": "Hotel Deluxe, Fort",
+"x": 72.8331,
+"y": 18.9338,
+"s": "Kerala, Pitha Street",
+"t": "Fish curry and rice, fried surmai, bangda and tarli curry, and pomfret cooked in banana leaf.",
+"f": "Many of the people who eat here are Keralites, nurses among them.",
+"u": "https://curlytales.com/get-ready-authentic-kerala-food-mumbai-hotel-deluxe/",
+"w": "Curly Tales, October 2017",
+"m": [
+[
+"https://finelychopped.net/30-places-to-eat-like-a-local-in-mumbai/",
+"Finely Chopped, 30 places to eat like a local"
+]
+]
+},
+{
+"k": "eat",
+"n": "Maasoli Lunch Home, Fort",
+"x": 72.8339,
+"y": 18.9349,
+"s": "Maharashtrian and Kerala, Rustom Sidhwa Marg",
+"t": "Masoli is Marathi for fish. A lunch home, listed as open only from noon to four.",
+"f": "",
+"u": "https://www.district.in/dining/mumbai/maasoli-lunch-home-fort",
+"w": "District",
+"m": []
+},
+{
+"k": "eat",
+"n": "Highway Gomantak, Bandra East",
+"x": 72.847,
+"y": 19.0567,
+"s": "Goan and Malvani, since 1991",
+"t": "A family restaurant beside the highway. It fries bombil, small pomfret and surmai, and cooks clams, oysters, crab and shark.",
+"f": "Ramesh and Shashikala Pottnis opened it in 1991.",
+"u": "https://www.knocksense.com/mumbai/synonymous-with-homestyle-malvani-food-since-1991-heres-the-story-of-bandras-highway-gomantak",
+"w": "Knocksense",
+"m": []
+},
+{
+"k": "eat",
+"n": "Mahim Koliwada seafood plaza",
+"x": 72.8368,
+"y": 19.0445,
+"s": "Koli food, since November 2023",
+"t": "The city’s first seafood plaza, by the beach. It shut from May to October 2025 for the rains and over quarrels between the groups, and had been shut before. Worli has the second. A third was planned at Khar Danda in December 2024.",
+"f": "Run by 14 self-help groups of Koli women, about ten in each. More than 30,000 people came in the first three months or so.",
+"u": "https://www.knocksense.com/mumbai/mumbais-first-sea-food-plaza-empowers-women-promotes-sustainability-30k-footfall-in-90-days",
+"w": "Knocksense, on the first 90 days",
+"m": [
+[
+"https://www.freepressjournal.in/mumbai/mumbai-news-citys-first-seafood-plaza-at-mahim-koliwada-reopens-after-6-month-closure-due-to-internal-disputes-and-monsoon-break",
+"Free Press Journal, October 2025"
+],
+[
+"https://www.freepressjournal.in/mumbai/mumbai-bmc-plans-third-seafood-plaza-in-khar-danda-koliwada-invites-public-feedback-before-launch",
+"Free Press Journal, December 2024"
+]
+]
+},
+{
+"k": "eat",
+"n": "Versova Koli seafood festival",
+"x": 72.8095,
+"y": 19.137,
+"s": "Three days each January, since 2006",
+"t": "About 50 to 60 stalls of Koli food, with crab, lobster, squid, oysters and fried fish roe beside the daily fish.",
+"f": "The village runs it. Stalls are shared out by drawing lots, and one group is of 30 women from Versova.",
+"u": "https://exhibits.jioinstitute.edu.in/spotlight/taste-of-the-sea-versova-koli-seafood-festival",
+"w": "Jio Institute, Koli cuisine",
+"m": []
+},
+{
+"k": "eat",
+"n": "Shri Datta Boarding, Lalbaug",
+"x": 72.8368,
+"y": 18.9938,
+"s": "Mill workers’ eating house, 1920",
+"t": "One of the last khanavals of the mill district. At the peak about 650 of them fed the mill hands, many of whom came from the Konkan. A usual plate had rice, fried fish, a little fish or prawn curry and sol kadhi.",
+"f": "",
+"u": "https://gfm.akshayakalpa.org/read/feature-article/mumbais-khanavals-sustenance-for-textile-mills-workers",
+"w": "Good Food Movement, on the khanavals",
+"m": []
+},
+{
+"k": "eat",
+"n": "Chaitanya, Dadar",
+"x": 72.8328,
+"y": 19.0182,
+"s": "Malvani, Agar Bazar",
+"t": "Known for fried bombil and pomfret thali.",
+"f": "Surekha Tamble opened it after finding the city’s Malvani food untrue to home.",
+"u": "https://finelychopped.net/30-places-to-eat-like-a-local-in-mumbai/",
+"w": "Finely Chopped, 30 places to eat like a local",
+"m": []
+},
+{
+"k": "eat",
+"n": "Pradeep Gomantak Bhojanalay, Fort",
+"x": 72.8341,
+"y": 18.9348,
+"s": "Goan Hindu, near the fire brigade",
+"t": "A small lunch place for fish thali and fried bombil.",
+"f": "",
+"u": "https://finelychopped.net/30-places-to-eat-like-a-local-in-mumbai/",
+"w": "Finely Chopped, 30 places to eat like a local",
+"m": []
+},
+{
+"k": "eat",
+"n": "Hotel Grant House, Fort",
+"x": 72.835,
+"y": 18.9456,
+"s": "Lunch by the police headquarters",
+"t": "Fish thali, fried fish and seafood pulao.",
+"f": "It grew from a tea stall in the canteen of the police headquarters.",
+"u": "https://finelychopped.net/30-places-to-eat-like-a-local-in-mumbai/",
+"w": "Finely Chopped, 30 places to eat like a local",
+"m": []
+},
+{
+"k": "eat",
+"n": "Maaslli, Worli",
+"x": 72.8165,
+"y": 18.9965,
+"s": "Gaud Saraswat Brahmin",
+"t": "Stuffed pomfret, stuffed crab and kulith saar, a thin soup of horse gram, with tirfal, the local pepper. Few Brahmin communities eat fish, and this is one.",
+"f": "",
+"u": "https://thenodmag.com/content/food-of-koli-parsi-GSB-communities-of-mumbai",
+"w": "The Nod, on Koli, Parsi and GSB food",
+"m": [
+[
+"https://finelychopped.net/30-places-to-eat-like-a-local-in-mumbai/",
+"Finely Chopped, 30 places to eat like a local"
+]
+]
+},
+{
+"k": "eat",
+"n": "Mahesh Lunch Home, Fort",
+"x": 72.8337,
+"y": 18.9339,
+"s": "Mangalorean, since 1977",
+"t": "Known for butter garlic crab, fried pomfret and prawn biryani. It now has branches across the city.",
+"f": "",
+"u": "https://bhukkadcompany.com/mumbai/discover-15-best-seafood-restaurants-in-mumbai/",
+"w": "Bhukkad Company, seafood restaurants",
+"m": []
+},
+{
+"k": "eat",
+"n": "Trishna, Kala Ghoda",
+"x": 72.8324,
+"y": 18.9286,
+"s": "Mangalorean, more than 50 years old",
+"t": "Known for butter garlic crab and fried fish.",
+"f": "",
+"u": "https://bhukkadcompany.com/mumbai/discover-15-best-seafood-restaurants-in-mumbai/",
+"w": "Bhukkad Company, seafood restaurants",
+"m": []
+},
+{
+"k": "eat",
+"n": "Gajalee, Vile Parle",
+"x": 72.8516,
+"y": 19.1038,
+"s": "Malvani",
+"t": "Known for bombil fry and tandoori pomfret. It has several branches.",
+"f": "",
+"u": "https://bhukkadcompany.com/mumbai/discover-15-best-seafood-restaurants-in-mumbai/",
+"w": "Bhukkad Company, seafood restaurants",
+"m": []
+},
+{
+"k": "eat",
+"n": "Fresh Catch, Bandra",
+"x": 72.8295,
+"y": 19.0535,
+"s": "Karwar and Goa",
+"t": "Prawn curry and fried bombil, on Hill Road. The marker is approximate.",
+"f": "Begun by Francis Fernandes, who grew up in Karwar. The next generation opened it again in Bandra.",
+"u": "https://finelychopped.net/30-places-to-eat-like-a-local-in-mumbai/",
+"w": "Finely Chopped, 30 places to eat like a local",
+"m": []
+},
+{
+"k": "eat",
+"n": "Sanman, Alibag",
+"x": 72.8758,
+"y": 18.6436,
+"s": "Koli seafood, since 1981",
+"t": "In Israil Lane, near the old town. A guide of 2024 names it with Guruprasad, Shalimar and Patang, on the road to Revdanda.",
+"f": "",
+"u": "https://homegrown.co.in/homegrown-explore/a-homegrowns-guide-to-the-best-fish-thalis-in-alibaug",
+"w": "Homegrown, fish thalis in Alibag, February 2024",
+"m": [
+[
+"https://thenodmag.com/content/food-of-koli-parsi-GSB-communities-of-mumbai",
+"The Nod, on Koli, Parsi and GSB food"
+]
+]
+},
+{
+"k": "farm",
+"n": "Dharavi Koliwada’s creek ponds",
+"x": 72.8535,
+"y": 19.0502,
+"s": "In use, said to be over 200 years old",
+"t": "About 50 ponds lie in the mangroves of the Mithi, across from the offices of Bandra Kurla Complex. A sluice lets in the high tide, with fish, eggs and young, and shuts out dirty water. Tilapia and crab grow inside.",
+"f": "Each Koli family looks after the ponds it inherited, and goes on Mondays, Wednesdays and Fridays to clean and fish. In the rains, when boats stay in, the fish is sold in other koliwadas too. Fewer of the young have time for it.",
+"u": "https://urbz.net/articles/amphibious-habitats-breathing-air-breathing-out-water",
+"w": "urbz, Amphibious habitats",
+"m": [
+[
+"https://urbz.net/articles/towards-mangrove-economy",
+"urbz, Towards a mangrove economy"
+],
+[
+"https://exhibits.jioinstitute.edu.in/spotlight/dharavi-koliwada",
+"Jio Institute, Dharavi Koliwada"
+]
+]
+},
+{
+"k": "farm",
+"n": "Mandwa’s seaweed farm",
+"x": 72.873,
+"y": 18.806,
+"s": "Growing, May 2026",
+"t": "A red seaweed, Kappaphycus, on some 50 bamboo rafts and 20 long lines. It is cut every 45 days and sold for carrageenan, which thickens food. Some of it also goes into fertiliser. The partners speak of 250 units between Mandwa and Alibag.",
+"f": "Koli families of a cooperative, 11 members in the report. Men work at sea and women tie the seed lines. They want a steady buyer, insurance, permits and a seed bank nearby.",
+"u": "https://thebetterindia.com/sustainability/seaweed-farming-india-climate-blue-economy-11838683",
+"w": "The Better India, May 2026",
+"m": [
+[
+"https://www.deccanherald.com/amp/story/india/maharashtra/seaweed-farming-boosts-coastal-livelihoods-in-maharashtras-raigad-3946111",
+"Deccan Herald, March 2026"
+],
+[
+"https://www.dpworld.com/en/news/how-seaweed-farming-can-help-indias-fishing-communities-adapt-to-climate-change",
+"DP World, which pays for part of it"
+]
+]
+},
+{
+"k": "farm",
+"n": "Shahapur and Dherand’s shrimp tanks",
+"x": 72.972,
+"y": 18.742,
+"s": "From 65 tanks to about 250, August 2026",
+"t": "Tanks of black tiger prawn and jitada on salt land beside Dharamtar Creek. Prawns reach 100 to 200 g in about six months. There is no hatchery in the Konkan, so the young come from the east coast. The marker is approximate.",
+"f": "Farmers say they earn Rs 2 to 5 lakh an acre. Land records do not show the tanks, so they get no legal fresh water. They want land taken for industry and left idle to be opened for tanks. A power plant planned here was cancelled.",
+"u": "https://pudhari.news/maharashtra/raigad/alibag-kharepat-shrimp-farming-black-tiger-prawn-farmers-profit-ab96",
+"w": "Pudhari, in Marathi, August 2026",
+"m": [
+[
+"https://www.gem.wiki/Coastal_Maharashtra_Project",
+"Global Energy Monitor, on the power plant"
+]
+]
+},
+{
+"k": "farm",
+"n": "Jitada in the rice fields",
+"x": 73.0062,
+"y": 18.6921,
+"s": "Studied in 2017",
+"t": "Farmers along Dharamtar Creek raise jitada, the Asian sea bass, in salt-land rice fields and small ponds. The young fish are netted wild in the creek from mid-May to August. The practice is said to be more than 150 years old.",
+"f": "Of 50 farmers asked, 84% grew it together with rice. They were at Poynad, Shahabaj, Vashi near Pen and other creek villages.",
+"u": "http://isasat.org/DAPOLI%20AARJ%20CTP/AARJ_1_1_6.pdf",
+"w": "Study of jitada farming in Raigad, 2017",
+"m": [
+[
+"https://alibagonline.com/fisheries-at-alibag/",
+"Alibag Online"
+]
+]
+},
+{
+"k": "farm",
+"n": "Gunabai’s crab ponds, Vashi",
+"x": 72.9925,
+"y": 19.0745,
+"s": "About 20 years, as told in 2022",
+"t": "Mud crabs raised in half a hectare of tidal ponds. Young crabs, fish and shrimp come in at high tide through a sluice hung with a bag net. More young crabs are bought from Ratnagiri. Crabs are fattened for 40 to 50 days in floating plastic boxes, and the big ones weigh 1 to 2 kg. The marker is approximate.",
+"f": "Gunabai Sutar of Vashi village fished a creek channel near home until it was filled in. She then caught crabs by hand on the creek shore, bought from other women, and came to sell to Chennai and Singapore. In 2022 she sent out 1,000 to 2,000 kg a month, gave work to eight people and trained other women. An Agri festival honoured her in 2015, when a report called her Vashi’s crab aunt.",
+"u": "https://www.genderaquafish.org/docsevents/TS-218_GAF8.pdf",
+"w": "Manju Lekshmi, Greeshma and Edwin, Central Institute of Fisheries Technology, November 2022",
+"m": [
+[
+"https://yourstory.com/marathi/e9e5b31e59-vashi-village-39-khekadya-39-s-aunt-carpenters-gunabai",
+"YourStory, in Marathi, December 2015"
+]
+]
+},
+{
+"k": "farm",
+"n": "Ghansoli’s fishers and crab",
+"x": 72.988,
+"y": 19.1262,
+"s": "Studied in 2015 and 2016",
+"t": "A study for the regional planning authority looked at 12 creek sites for raising crabs in pens among the mangroves. Ghansoli had some of the best water of them, though its mud held more copper than the guideline the study used.",
+"f": "The Mariaayi fishers’ society, whose members come from 13 villages from Ghansoli to Vashi, wanted to be trained. They spoke of sewage let into the creek and of falling catches.",
+"u": "http://www.mmreis.org.in/images/implementation/final_report_Mud_Crab_farming.pdf",
+"w": "TerraNero, final report on mangrove crab farming for the MMR Environment Improvement Society",
+"m": []
+},
+{
+"k": "farm",
+"n": "Crab pens planned, Rewas",
+"x": 72.9306,
+"y": 18.7906,
+"s": "Chosen by a study, 2015 to 2016",
+"t": "One of two sites picked, of 12, for raising crabs in pens and oysters on racks among the mangroves. It had clean-water plankton, 55 kinds of bird in the winter count and all five mangroves the study looked for. No report that the pens were built has been found.",
+"f": "Eleven families, with no society of their own, wanted to learn and to look after the mangroves.",
+"u": "http://www.mmreis.org.in/images/implementation/final_report_Mud_Crab_farming.pdf",
+"w": "TerraNero, final report on mangrove crab farming for the MMR Environment Improvement Society",
+"m": []
+},
+{
+"k": "farm",
+"n": "Crab pens planned, Gorai",
+"x": 72.7965,
+"y": 19.232,
+"s": "Chosen by a study, 2015 to 2016",
+"t": "The other site picked for crab pens, though its water held the least oxygen of the 12. No report that the pens were built has been found.",
+"f": "The fishers’ society did not want it. Its members had tried mangrove crabs before, on their own, and failed.",
+"u": "http://www.mmreis.org.in/images/implementation/final_report_Mud_Crab_farming.pdf",
+"w": "TerraNero, final report on mangrove crab farming for the MMR Environment Improvement Society",
+"m": []
+},
+{
+"k": "feed",
+"n": "Kuta from Madh",
+"x": 72.794,
+"y": 19.141,
+"s": "Feed and manure",
+"t": "Kuta is a dried mix of tiny prawns and shrimp, sold for poultry feed and fertiliser. Fish waste is also dried on the ground here and sold to make fishmeal, for poultry and farmed fish.",
+"f": "Madh is said to sell most of its catch dried.",
+"u": "https://headhuntingm.substack.com/p/rising-tides-the-vanishing-fisher",
+"w": "Geoff Ells, August 2025",
+"m": [
+[
+"https://citizenmatters.in/impact-of-unseasonal-rain-on-dry-fish-businesses-climate-change-livelihood-mumbai/",
+"Citizen Matters, November 2022"
+]
+]
+},
+{
+"k": "feed",
+"n": "Global Marine Exports, Taloja",
+"x": 73.1162,
+"y": 19.0561,
+"s": "Makes fish meal and fish oil, plot G-2",
+"t": "Fish meal treated with steam, fish oil and a paste of fish solubles, at a factory in the Taloja estate. The firm says they go into feed for poultry and farmed fish, and that the oil is also used in soap, paint and tanning. It gives 2014 as its first year.",
+"f": "It does not say which fish it uses, or who lands it.",
+"u": "https://globalmarineexports.com/about-us/",
+"w": "The firm’s own page",
+"m": [
+[
+"https://e-mpeda.nic.in/registration/Rpt_Region_Wise_Exporters_Detailed.aspx?OffId=04&Office=RO+Mumbai&Categ=ExporterMT",
+"Register of manufacturer exporters, Marine Products Export Development Authority, 28 December 2026"
+]
+]
+},
+{
+"k": "feed",
+"n": "Siddhivinayak Fish Meal, Taloja",
+"x": 73.1207,
+"y": 19.0915,
+"s": "Makes fish meal and fish oil, plot V-38",
+"t": "Fish meal powder, made by drying fish at its own premises, and fish oil. It gives 2015 as its first year. The marker is the block, not the exact plot.",
+"f": "",
+"u": "https://e-mpeda.nic.in/registration/Rpt_Region_Wise_Exporters_Detailed.aspx?OffId=04&Office=RO+Mumbai&Categ=ExporterMT",
+"w": "Register of manufacturer exporters, Marine Products Export Development Authority, 28 December 2026",
+"m": [
+[
+"https://www.tradeindia.com/products/fish-meal-powder-5855838.html",
+"The firm’s trade listing"
+]
+]
+},
+{
+"k": "feed",
+"n": "Aquaprime Marine Exports, Taloja",
+"x": 73.112,
+"y": 19.066,
+"s": "Makes feed meals, plot 54",
+"t": "Fish meal, meal from shrimp heads, and meal from jawla, the tiny dried shrimp. The firm says it serves poultry and fish feed makers, since 2005. The marker is the estate, not the plot.",
+"f": "",
+"u": "https://e-mpeda.nic.in/registration/Rpt_Region_Wise_Exporters_Detailed.aspx?OffId=04&Office=RO+Mumbai&Categ=ExporterMT",
+"w": "Register of manufacturer exporters, Marine Products Export Development Authority, 28 December 2026",
+"m": [
+[
+"https://aquaprimemarineexports.com/",
+"The firm’s own page"
+]
+]
+},
+{
+"k": "feed",
+"n": "Fish meal at Uttan",
+"x": 72.7855,
+"y": 19.2925,
+"s": "M M Enterprises, Pali Road",
+"t": "Sun-dried and sterilised fish meal, shrimp meal and dry jawla, beside one of the coast’s large fish drying shores. It gives 1997 as its first year. The marker is approximate.",
+"f": "",
+"u": "https://e-mpeda.nic.in/registration/Rpt_Region_Wise_Exporters_Detailed.aspx?OffId=04&Office=RO+Mumbai&Categ=ExporterMT",
+"w": "Register of manufacturer exporters, Marine Products Export Development Authority, 28 December 2026",
+"m": [
+[
+"https://www.tradeindia.com/m-m-enterprises-62329/",
+"The firm’s trade listing"
+]
+]
+},
+{
+"k": "feed",
+"n": "Vasai’s banana gardens",
+"x": 72.795,
+"y": 19.372,
+"s": "Fish as manure, 1882",
+"t": "The young plants were set with a handful of oil-cake, rotten fish and dung, and given fish again in the fourth month. Fish was cheaper than other manure, needed less water and gave a better crop, though it bred worms. Nine kinds of banana were grown here.",
+"f": "Coconut palms from their fifth to tenth year got about 22 pounds of powdered dry fish, called kuta, in a ditch around the tree.",
+"u": "https://archive.org/details/cu31924084672942",
+"w": "Gazetteer of the Bombay Presidency, Thana, 1882",
+"m": []
+},
+{
+"k": "feed",
+"n": "Alibag’s coconut gardens",
+"x": 72.9005,
+"y": 18.612,
+"s": "Fish as manure, 1964",
+"t": "The Kolaba gazetteer gives the same recipe for young palms, about 20 pounds of dry fish powder mixed with earth in the ditch round each. The marker shows the garden belt at Nagaon, not one garden.",
+"f": "Whether gardeners here still use fish has not been found.",
+"u": "https://archive.org/details/dli.csl.3270",
+"w": "Kolaba District Gazetteer, 1964",
+"m": []
+}
+]
