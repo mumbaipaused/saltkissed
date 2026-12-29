@@ -1,5 +1,34 @@
 [
 {
+"d": "2026-12-28",
+"r": "Raigad",
+"n": "Strong winds stop deep-sea fishing",
+"t": "Two to three days of strong wind largely halted deep-sea fishing from Raigad in late December 2026, a high-earning month. About 2,200 of the district's 4,200 boats fish in deep sea. Boats crowded into Uran, Alibag, Murud and Shrivardhan, and 28 from Gujarat sheltered off Agardanda.",
+"w": [
+"Uran",
+"Alibag"
+],
+"at": [
+[
+"Uran",
+72.9277,
+18.9146
+],
+[
+"Alibag",
+72.8757,
+18.6398
+]
+],
+"l": [
+[
+"https://pudhari.news/maharashtra/raigad/raigad-fishing-suspended-due-to-strong-winds-gujarat-boats-take-shelter-at-agardanda-sb97",
+"Pudhari, 28 December 2026"
+]
+],
+"k": 0
+},
+{
 "d": "2026-12-27",
 "r": "Mumbai suburbs and Uttan",
 "n": "Lost mangroves to be replaced in Palghar",
@@ -16,6 +45,21 @@
 ],
 "k": 1,
 "p": "Versova to Bhayandar coastal road"
+},
+{
+"d": "2026-12-27",
+"r": "Navi Mumbai",
+"n": "Volunteers clear 600 kg from mangroves",
+"t": "65 volunteers of the Environment Life Foundation removed about 600 kg of waste, in the 332nd week of their clean-ups.",
+"w": [],
+"at": [],
+"l": [
+[
+"https://www.freepressjournal.in/mumbai/navi-mumbai-mangrove-cleanup-65-volunteers-remove-600-kg-of-waste-as-environment-life-foundation-completes-332-weeks",
+"Free Press Journal, 27 December 2026"
+]
+],
+"k": 0
 },
 {
 "d": "2026-12-26",
