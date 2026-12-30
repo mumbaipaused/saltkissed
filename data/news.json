@@ -1,5 +1,63 @@
 [
 {
+"d": "2026-12-29",
+"r": "Mumbai",
+"n": "Fine for fish water on local trains",
+"t": "Central Railway has warned at CSMT station of a Rs 1,000 fine for spilling fish water on platforms or in trains, up from Rs 500 in August 2026. It says passengers have slipped. Koli women carry fish by local train, and their union calls it a threat to their living. It wants trolleys and marked space for fish boxes. After a meeting on 29 December, fishers said the railway had promised no fines for 15 days.",
+"w": [],
+"at": [],
+"l": [
+[
+"https://www.freepressjournal.in/mumbai/mumbais-koli-community-threatens-protests-over-central-railways-1000-fine-for-fish-water-spillage-in-local-trains",
+"Free Press Journal, 29 December 2026"
+],
+[
+"https://www.freepressjournal.in/mumbai/mumbais-koli-women-in-the-firing-line-as-1000-fine-warning-over-fish-water-spills-raises-concerns",
+"Free Press Journal, 28 December 2026"
+]
+],
+"k": 1
+},
+{
+"d": "2026-12-29",
+"r": "Mumbai city",
+"n": "Low tide shows an old pier",
+"t": "A video of bare rock and stone blocks off Marine Drive led people to ask if the sea was drying up. It was an ordinary very low tide, after the full moon of 24 December 2026. The architect Rahul Mehrotra has said the blocks are what is left of a pier used to unload material when Back Bay was filled.",
+"w": [
+"Marine Drive"
+],
+"at": [],
+"l": [
+[
+"https://pudhari.news/maharashtra/mumbai/marine-drive-mumbai-arabian-sea-water-recedes-unusual-stone-steps-viral-video-ab96",
+"Pudhari, 29 December 2026"
+]
+],
+"k": 0
+},
+{
+"d": "2026-12-28",
+"r": "Palghar",
+"n": "Port opponents reject compensation, block trucks",
+"t": "The committee opposing the port calls the package of 17 December 2026 one-sided. It says the welfare fund was cut from Rs 100 crore in the draft to Rs 50 crore, and that a new 500 m rule could leave many fishers out. It wants the package suspended and says it will go on until the port is cancelled. On 28 December 2026 Tushar Gandhi joined local people who sat on the road and stopped trucks carrying stone for the port.",
+"w": [
+"Vadhavan port"
+],
+"at": [],
+"l": [
+[
+"https://thecsrjournal.in/tushar-gandhi-protests-wadhawan-port-project-hindi",
+"The CSR Journal, 28 December 2026"
+],
+[
+"https://pudhari.news/maharashtra/palghar/vadhavan-port-project-fishermen-protest-compensation-package-palghar-sb97",
+"Pudhari, 21 December 2026"
+]
+],
+"k": 1,
+"p": "Vadhavan port"
+},
+{
 "d": "2026-12-28",
 "r": "Raigad",
 "n": "Strong winds stop deep-sea fishing",
@@ -199,8 +257,8 @@
 ],
 [
 "Cuffe Parade",
-72.8189,
-18.9158
+72.8239,
+18.9187
 ],
 [
 "Khar Danda",
@@ -230,24 +288,6 @@
 ]
 ],
 "k": 1
-},
-{
-"d": "2026-12-21",
-"r": "Palghar",
-"n": "Port committee rejects compensation package",
-"t": "The committee opposing the port calls the package of 17 December 2026 one-sided. It says the welfare fund was cut from Rs 100 crore in the draft to Rs 50 crore, and that a new 500 m rule could leave many fishers out. It wants the package suspended and says it will go on until the port is cancelled.",
-"w": [
-"Vadhavan port"
-],
-"at": [],
-"l": [
-[
-"https://pudhari.news/maharashtra/palghar/vadhavan-port-project-fishermen-protest-compensation-package-palghar-sb97",
-"Pudhari, 21 December 2026"
-]
-],
-"k": 1,
-"p": "Vadhavan port"
 },
 {
 "d": "2026-12-17",

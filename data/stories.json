@@ -82,14 +82,30 @@
 },
 {
 "k": "ero",
+"n": "Thane Creek, narrowing",
+"x": 72.983,
+"y": 19.155,
+"s": "A fifth less water, 1972 to 2020",
+"t": "A study by the Mangrove Foundation compared satellite pictures taken at low tide. From the harbour mouth up to Thane, the creek’s water shrank from 70 to 55 sq km in 48 years. The mouth is about 1.1 km narrower. Near the top, several stretches have lost half their width or more. Silt settled at the edges and mangroves grew on it, from 43 sq km in 2005 to 57 in 2020. The authors think land filling along the banks, and dredging near the mouth for the two ports, may be adding to the silt. They did not test this. If it goes on, they warn, the creek’s link to the Ulhas river could close within a few decades. The oldest pictures are coarse, 60 m to a dot, so widths near the top are rough.",
+"u": "https://www.currentscience.ac.in/Volumes/124/03/0363.pdf",
+"w": "Adluri and others, Current Science, 2023"
+},
+{
+"k": "ero",
 "n": "Machhimar Nagar sea wall",
-"x": 72.8185,
-"y": 18.9118,
-"s": "Wall, March 2026",
-"t": "A 420 m wall at Machhimar Nagar 5, Cuffe Parade. Residents of the towers nearby protested that it helps people settle on the shore, and asked for tetrapods instead. The Maritime Board says its slope prevents that.",
+"x": 72.8219,
+"y": 18.9163,
+"s": "Being built, March 2026",
+"t": "A 420 m wall at Machhimar Nagar 5, Cuffe Parade. An association of residents of the towers says the land is not eroding and that the wall will bring more building on the shore. It wants tetrapods instead. The Maritime Board says the wall has coastal clearance, that its design came from the government’s water research station in Pune, and that its slope prevents building. The marker is approximate.",
 "u": "https://www.freepressjournal.in/mumbai/clash-erupts-between-cuffe-parade-residents-and-fishermen-community-during-protest-meet-over-sea-wall-at-machimar-nagar",
 "w": "Free Press Journal, March 2026",
-"f": "A resident of the fishing colony said the wall is needed because the sea comes into their houses in the rains."
+"f": "They say the sea comes into their houses in the rains, and that the wall protects them. On 15 March a large group of fishers came to oppose the residents’ protest.",
+"m": [
+[
+"https://www.freepressjournal.in/mumbai/mumbai-news-cuffe-parade-residents-to-protest-on-march-15-against-coastal-encroachment-and-illegal-reclamation",
+"Free Press Journal, what the residents say, March 2026"
+]
+]
 },
 {
 "k": "ero",
@@ -327,11 +343,31 @@
 "n": "Harbour shipping channel",
 "x": 72.862,
 "y": 18.905,
-"s": "Dredged",
-"t": "The deep channel to both ports is given as 33.5 km long and dredged to 13.1 to 14.2 m, in a plan to go to 15.9 m that used a survey of 2015. It meant digging out 35 million cubic metres. About 6 million settle back every year.",
-"u": "https://mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2019-07/Final_Executive_Summary_JNPT.pdf",
-"w": "Jawaharlal Nehru Port, summary for the public hearing",
-"f": "The summary covers sea life but says nothing about fishing."
+"s": "About 21 million cubic metres dredged in 2025",
+"t": "Silt keeps filling the deep channel, about 35 km long, that ships take to the port at Nhava Sheva. Mumbai’s older port shares about 25 km of it. The last deepening was planned to dig out 35 million cubic metres. After it, the port expected to clear about 6 million a year. NITI Aayog, the government’s planning body, puts the figure for 2025 at about 21 million, a quarter of the total for India’s major ports. It says the reason is the channel’s depth and length. No study was found that explains the gap, and the figures may not be counted in the same way.",
+"u": "https://www.niti.gov.in/sites/default/files/2026-12/The-Role-and-Future-of-Dredging-in-Maritime-Infrastructure-Development.pdf",
+"w": "NITI Aayog, December 2026",
+"f": "A report of 2023 from Hanuman Koliwada, whose people were moved for the port, tells of silted fishing grounds. The port’s own summary covers sea life but says nothing about fishing.",
+"m": [
+[
+"https://mpcb.gov.in/sites/default/files/public_hearing/exe_summary/2019-07/Final_Executive_Summary_JNPT.pdf",
+"The port’s summary for the public hearing"
+],
+[
+"https://citizenmatters.in/livelihood-a-missing-puzzle-in-the-incomplete-picture-of-fair-resettlement-at-uran-koliwada-47383",
+"Citizen Matters, March 2023"
+]
+]
+},
+{
+"k": "sea",
+"n": "Where the dredged mud goes",
+"x": 72.7,
+"y": 18.9167,
+"s": "Dumping ground DS-3",
+"t": "Mud from the shipping channel is dropped here, in the open sea about 11 km west of Colaba. An audit of 2022 says it is not tested first. The government’s water research station in Pune compared satellite pictures and saw no significant change in the shoreline around Mumbai from 2010 to 2017. It did that study for the port, and it was read here only through the audit.",
+"u": "https://ewsdata.rightsindevelopment.org/files/documents/01/ADB-56272-001_CFye4Lp.pdf",
+"w": "Audit for the Asian Development Bank, November 2022"
 },
 {
 "k": "sea",
@@ -616,7 +652,10 @@
 "https://uaps2015.popconf.org/papers/151200",
 "Study of 2015, for the count"
 ]
-]
+],
+"g": "airport",
+"d": "Vadghar and Karanjade",
+"h": 512
 },
 {
 "k": "mov",
@@ -633,7 +672,10 @@
 "https://uaps2015.popconf.org/papers/151200",
 "Study of 2015, for the count"
 ]
-]
+],
+"g": "airport",
+"d": "Vadghar and Karanjade",
+"h": 494
 },
 {
 "k": "mov",
@@ -650,7 +692,10 @@
 "https://uaps2015.popconf.org/papers/151200",
 "Study of 2015, for the count"
 ]
-]
+],
+"g": "airport",
+"d": "Vadghar and Karanjade",
+"h": 198
 },
 {
 "k": "mov",
@@ -667,7 +712,10 @@
 "https://www.saamana.com/article-on-navi-mumbai-airport-opens-today-amid-ongoing-protest-over-di-ba-patil-name/",
 "Saamana, in Marathi, October 2025"
 ]
-]
+],
+"g": "airport",
+"d": "Vadghar and Karanjade",
+"h": 77
 },
 {
 "k": "mov",
@@ -684,7 +732,9 @@
 "https://www.pressreader.com/india/business-standard/20170227/281522225864599",
 "Business Standard, February 2017"
 ]
-]
+],
+"g": "airport",
+"h": 109
 },
 {
 "k": "mov",
@@ -705,7 +755,10 @@
 "https://uaps2015.popconf.org/papers/151200",
 "Study of 2015, for the count"
 ]
-]
+],
+"g": "airport",
+"d": "Ulwe",
+"h": 524
 },
 {
 "k": "mov",
@@ -722,7 +775,10 @@
 "https://uaps2015.popconf.org/papers/151200",
 "Study of 2015, for the count"
 ]
-]
+],
+"g": "airport",
+"d": "Ulwe",
+"h": 441
 },
 {
 "k": "mov",
@@ -739,7 +795,10 @@
 "https://uaps2015.popconf.org/papers/151200",
 "Study of 2015, for the count"
 ]
-]
+],
+"g": "airport",
+"d": "Ulwe",
+"h": 837
 },
 {
 "k": "mov",
@@ -760,7 +819,9 @@
 "https://uaps2015.popconf.org/papers/151200",
 "Study of 2015, for the count"
 ]
-]
+],
+"d": "Ulwe",
+"h": 510
 },
 {
 "k": "mov",
@@ -780,6 +841,190 @@
 [
 "https://remumbai.in/2026/11/02/navi-mumbai-airport-works-hc-orders-assessment-of-livelihood-losses-of-3151-fishermen/",
 "Re-mumbai, November 2026"
+]
+]
+},
+{
+"k": "mov",
+"n": "Sheva Koliwada",
+"x": 72.9636,
+"y": 18.9518,
+"s": "Moved for the port at Nhava Sheva, 1985",
+"t": "The Koli hamlet stood at the northern tip of Sheva, by the ferry to Nhava. Its families agreed in 1985 to move to a transit camp at Uran until new homes were ready. They are still in the camp.",
+"f": "256 families were moved. They fished, and also grew food, made salt, gathered shellfish and picked mango and cashew. In January 2023 some of them went back to the old site, which was standing empty.",
+"u": "https://citizenmatters.in/livelihood-a-missing-puzzle-in-the-incomplete-picture-of-fair-resettlement-at-uran-koliwada-47383",
+"w": "Citizen Matters, March 2023",
+"m": [
+[
+"https://tribe.article-14.com/post/land-taken-away-39-years-ago-for-india-s-second-largest-port-fisherfolk-farmers-stuck-in-derelict-transit-camp--674fc4dbd8222",
+"Article 14, on the two hamlets of Sheva"
+],
+[
+"https://zenodo.org/records/8387943",
+"Survey of India sheet of 1970, for the place"
+]
+],
+"d": "Hanuman Koliwada",
+"h": 256,
+"g": "sheva"
+},
+{
+"k": "mov",
+"n": "Sheva",
+"x": 72.955,
+"y": 18.9417,
+"s": "Moved for the port at Nhava Sheva, 1985",
+"t": "The farming village stood in the middle of a small wooded island, with a post office, fields and salt pans to the east. In satellite pictures the port now wraps around it, and the middle is still green.",
+"f": "361 families were sent to Bokadvira, beside Uran. Villagers say the rules entitled them to about 33 hectares and that they got about 10.",
+"u": "https://tribe.article-14.com/post/land-taken-away-39-years-ago-for-india-s-second-largest-port-fisherfolk-farmers-stuck-in-derelict-transit-camp--674fc4dbd8222",
+"w": "Article 14, on the two hamlets of Sheva",
+"m": [
+[
+"https://www.navarashtra.com/maharashtra/raigad/uran-new-sheva-hanuman-koliwada-villagers-protest-for-rehabilitation-land-against-jnpa-raigad-news-marathi-1306207.html",
+"Navarashtra, in Marathi, August 2026"
+],
+[
+"https://zenodo.org/records/8387943",
+"Survey of India sheet of 1970, for the place"
+]
+],
+"d": "Navin Sheva, at Bokadvira",
+"h": 361,
+"g": "sheva"
+},
+{
+"k": "mov",
+"n": "Popharan",
+"x": 72.6758,
+"y": 19.8189,
+"s": "Moved for the atomic power station at Tarapur, about 2002",
+"t": "A shore village just south of the power station. It was cleared to keep people 1.6 km away from two new reactors, units 3 and 4. A researcher who visited the new village says it floods in the rains and that many houses, poorly built, stand empty.",
+"f": "Fishers and farmers had lived side by side here. In 2011 a court was told that fishing families had been moved about 5 km from the sea, with no room for boats or nets. The court then asked if each of 433 displaced fishing families could have a hectare to farm. The new village is not on this map, because its place was not found on an open map.",
+"u": "https://blog.castac.org/2026/06/a-progress-without-people-six-decades-of-living-next-to-indias-first-nuclear-power-plant/",
+"w": "Prerna Gupta, Platypus, June 2026",
+"m": [
+[
+"https://indiaenvironmentportal.org.in/news-clippings/tarapur-project-displaced-fishermen-to-get-coastal-land",
+"DNA, October 2011"
+],
+[
+"https://indiaenvironmentportal.org.in/news-clippings/can-land-be-given-to-tarapur-fishermen-hc",
+"Times of India, November 2011"
+],
+[
+"https://icsf.net/newss/maharashtra-rocking-the-boat-for-the-ship/",
+"The Hindu, copied by ICSF"
+],
+[
+"https://zenodo.org/records/8387943",
+"Survey of India sheet of 1970, for the place"
+]
+],
+"g": "tarapur"
+},
+{
+"k": "mov",
+"n": "Akkarpatti",
+"x": 72.6684,
+"y": 19.8234,
+"s": "Moved for the atomic power station at Tarapur, by 2005",
+"t": "The nearest village to the new reactors, written Akarpati on the map of 1970. Together with Popharan it had 1,250 families, by papers in the Bombay High Court. Another count gave 1,167.",
+"f": "A case about the houses and land given to people of both villages began in 2004. By 2023 it had seen 87 hearings, and the court then ordered daily ones. How it ended has not been found. The new village is not on this map, because its place was not found on an open map.",
+"u": "https://www.freepressjournal.in/mumbai/mumbai-daily-hearings-scheduled-in-bombay-high-court-for-tarapur-anushakti-prakalp-pidit-janata-samitis-writ-petition",
+"w": "Free Press Journal, October 2023",
+"m": [
+[
+"https://icsf.net/newss/maharashtra-rocking-the-boat-for-the-ship/",
+"The Hindu, copied by ICSF"
+],
+[
+"https://www.downtoearth.org.in/environment/critical-problem-9327",
+"Down To Earth, 2005, for the other count"
+],
+[
+"https://zenodo.org/records/8387943",
+"Survey of India sheet of 1970, for the place"
+]
+],
+"g": "tarapur"
+},
+{
+"k": "mto",
+"n": "Hanuman Koliwada",
+"x": 72.9334,
+"y": 18.8938,
+"s": "A transit camp since 1985",
+"t": "Meant to be used for a short while. It has 1.9 hectares for the 256 families of Sheva Koliwada, who have since grown to about 450 households. 17.28 hectares were bought for them in 1985. The land now offered is 10.16 hectares. In May 2026 the Bombay High Court gave the port and the Union government six weeks to resettle them. In September it told officials to act within two weeks on the list of 256 families. Whether anyone has received a plot since has not been found.",
+"f": "Families say there is no room to dry or store fish. Houses are 200 to 300 square feet, against 3,000 to 4,000 in the old village. A report of May 2026 said water came for an hour once in 15 days.",
+"u": "https://citizenmatters.in/livelihood-a-missing-puzzle-in-the-incomplete-picture-of-fair-resettlement-at-uran-koliwada-47383",
+"w": "Citizen Matters, March 2023",
+"m": [
+[
+"https://tribe.article-14.com/post/land-taken-away-39-years-ago-for-india-s-second-largest-port-fisherfolk-farmers-stuck-in-derelict-transit-camp--674fc4dbd8222",
+"Article 14, on the two hamlets of Sheva"
+],
+[
+"https://www.saamana.com/hc-says-rehabilitate-the-project-affected-persons-of-hanuman-koliwada-within-six-week/",
+"Saamana, in Marathi, May 2026"
+],
+[
+"https://pudhari.news/maharashtra/raigad/uran-jnpa-project-affected-256-families-high-court-order-sb97",
+"Pudhari, in Marathi, September 2026"
+],
+[
+"https://pudhari.news/maharashtra/mumbai/sheva-koliwada-rehabilitation-high-court-order-jnpa-project-affected-uran-settlement-deadline-sb97",
+"Pudhari, in Marathi, May 2026, on the water"
+]
+]
+},
+{
+"k": "mto",
+"n": "Navin Sheva, at Bokadvira",
+"x": 72.9625,
+"y": 18.8817,
+"s": "New Sheva, since the 1980s",
+"t": "361 families of Sheva were given 237 plots on 10 hectares here. 33.64 hectares had been bought for them in 1985.",
+"f": "In August 2026 they joined the people of Hanuman Koliwada in calling a sit-in outside the port’s offices, to ask for the rest of the land. The marker is at Bokadvira village, so it is approximate.",
+"u": "https://tribe.article-14.com/post/land-taken-away-39-years-ago-for-india-s-second-largest-port-fisherfolk-farmers-stuck-in-derelict-transit-camp--674fc4dbd8222",
+"w": "Article 14, on the two hamlets of Sheva",
+"m": [
+[
+"https://www.navarashtra.com/maharashtra/raigad/uran-new-sheva-hanuman-koliwada-villagers-protest-for-rehabilitation-land-against-jnpa-raigad-news-marathi-1306207.html",
+"Navarashtra, in Marathi, August 2026"
+]
+]
+},
+{
+"k": "mto",
+"n": "Vadghar and Karanjade",
+"x": 73.0975,
+"y": 18.981,
+"s": "Plots for four airport villages",
+"t": "People of Chinchpada, Kolhi, Kopar and Vaghivali Wada were given plots here, beside Panvel. In 2021 many had still to build and were living on rent. In 2023 the planning agency Cidco gave families six years to build, since many could not start for want of money.",
+"f": "The marker is the middle of the area, not one site.",
+"u": "https://www.panvelvaibhav.page/2021/03/blog-post_79.html",
+"w": "Panvel Vaibhav, in Marathi, March 2021",
+"m": [
+[
+"https://www.freepressjournal.in/amp/mumbai/navi-mumbai-major-relief-for-airport-project-affected-people-as-cidco-grants-6-year-construction-period-extension",
+"Free Press Journal, October 2023"
+]
+]
+},
+{
+"k": "mto",
+"n": "Ulwe",
+"x": 73.0215,
+"y": 18.9708,
+"s": "Plots for four airport villages",
+"t": "People of Ulwe village, Targhar, Kombadbhuje and Ganeshpuri were given plots in the new town of Ulwe, west of the airport.",
+"f": "In October 2026 they still had no playground, park or open ground for festivals. The marker is the middle of the area, not one site.",
+"u": "https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i93892-txt-navimumbai-20261025103213",
+"w": "Sakal, in Marathi, October 2026",
+"m": [
+[
+"https://india.mongabay.com/2019/10/sky-bound-navi-mumbai-airport-leaves-project-affected-behind/",
+"Mongabay India, October 2019"
 ]
 ]
 },
@@ -1027,7 +1272,7 @@
 "x": 72.8368,
 "y": 19.0445,
 "s": "Koli food, since November 2023",
-"t": "The city’s first seafood plaza, by the beach. It shut from May to October 2025 for the rains and over quarrels between the groups, and had been shut before. Worli has the second. A third was planned at Khar Danda in December 2024.",
+"t": "The city’s first seafood plaza, by the beach. It shut from May to October 2025 for the rains and over quarrels between the groups, and had been shut before. Worli has the second. A third opened in 2025 by Khar Danda, at the end of Carter Road.",
 "f": "Run by 14 self-help groups of Koli women, about ten in each. More than 30,000 people came in the first three months or so.",
 "u": "https://www.knocksense.com/mumbai/mumbais-first-sea-food-plaza-empowers-women-promotes-sustainability-30k-footfall-in-90-days",
 "w": "Knocksense, on the first 90 days",

@@ -69,3 +69,11 @@ header p b{color:var(--ink,#111);font-weight:400}
 #lall ul{list-style:none;margin:0;padding:0;columns:3 300px;column-gap:36px}#lall li{break-inside:avoid;padding:0 0 12px;overflow-wrap:anywhere}#lall a{display:block;line-height:1.3}#lall a:hover{color:var(--on)}#lall span{display:block;color:var(--soft);font-size:14px;line-height:1.35}#b-links>p:last-child{margin-top:28px}
 @media(min-width:761px){#tabs{padding-inline:20px 8px}#tabs a{padding-inline:4px;font-size:clamp(13.5px,1.02vw,15px);letter-spacing:-.025em}}
 #tabs a[href="#links"] img{width:76px;object-fit:contain}#lq{width:min(100%,380px)}#b-links .tools{margin-bottom:12px}
+
+/* then and now, on the cards of villages that disappeared */
+.pair{display:grid;gap:8px;margin:12px 0}.pair figure{margin:0}.pair img{display:block;width:100%;height:auto;background:#eee}.pair figcaption{font-size:14px;color:var(--soft);padding-top:3px}
+
+/* sewage and water */
+#card .sw{display:flex;gap:9px;align-items:center;margin:4px 0;font-size:15px;line-height:1.25}#card .sw i{flex:none;width:16px;height:16px;border-radius:50%;box-sizing:border-box}
+#sew{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));padding-bottom:24px}#sew figure{margin:0}#sew svg{width:100%;height:auto;display:block;margin:4px 0 8px}#sew text{font:15px Arial,sans-serif;fill:#111}@media(max-width:760px){#sew text{font-size:22px}}
+#b-sew .key .c::before{background:#b3261e}#b-sew .key .l::before{background:#d18f00}#b-sew .key .u::before{background:#00857c}#b-sew .key .p::before{background:repeating-linear-gradient(135deg,#777 0 2px,#fff 2px 5px)}#b-sew .key{display:flex;flex-wrap:wrap;gap:4px 16px}
