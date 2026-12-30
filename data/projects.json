@@ -56,7 +56,7 @@
 "x": 72.966,
 "y": 19.286,
 "s": "Under way",
-"t": "A depot for four Metro lines, on about 174 hectares beside the Ulhas river in Thane. Work had begun by July 2025. The agency building it says the depot is outside the coastal zone. The raised road and track leading to it are not: they need 20 pillars across a small creek. In October 2025 the state coastal authority was reported to have said no mangroves may be cut. In January 2026 the Bombay High Court allowed 20 to be cut, on 0.39 hectares, with 5,332 to be planted in Palghar. The Thane ring Metro, which will have its own depot nearby at Kasarwadavli, is expected to affect about 5,380 mangroves along its route. The marker is approximate.",
+"t": "A depot for four Metro lines, on about 174 hectares beside the Ulhas river in Thane. Work had begun by July 2025. The agency building it says the depot is outside the coastal zone. The raised road and track leading to it are not: they need 20 pillars across a small creek. In October 2025 the state coastal authority was reported to have said no mangroves may be cut. In January 2026 the Bombay High Court allowed 20 to be cut, on 0.39 hectares, with 5,332 to be planted in Palghar. The Thane ring Metro, listed separately, will have its own depot nearby at Kasarwadavli. The marker is approximate.",
 "f": "The reports do not mention fishers. The land was held by farmers. In September 2026 the state agreed to give 198 of them developed plots.",
 "u": "https://indiankanoon.org/doc/5729013/",
 "w": "Bombay High Court, January 2026",
@@ -72,10 +72,46 @@
 [
 "https://swarajyamag.com/news-brief/maharashtra-approves-ownership-rights-for-198-landholders-displaced-by-mogharpada-metro-car-shed",
 "Swarajya, on the farmers, September 2026"
+]
+]
+},
+{
+"n": "Thane ring Metro",
+"x": 72.987,
+"y": 19.257,
+"s": "Under way, disputed, December 2026",
+"t": "A 29 km loop through Thane with 22 stations, between the Ulhas river and the national park, at about Rs 12,200 crore. It would affect about 5,380 mangroves. In May 2026 the Union ministry agreed in principle to give up 7.65 hectares of forest land for it, and on 22 July it gave coastal clearance. A report that month said there was still no settled plan to make up for the mangroves. The first pillar, between Vijay Nagari and Waghbil, was announced on 24 December. Bids were invited that month for the depot at Kasarwadavli, where about 57% of the land was in hand. Residents have marched for the project to be cancelled, and a petition in the Bombay High Court challenges the permission to fell trees. It is due in 2029. The marker is approximate, on the river side of the loop.",
+"f": "People of Chendani Koliwada say the line would affect homes and shops in the old Koli settlement, and want another route. In August 2026 the state promised a public hearing and a separate study for Chendani Koliwada and old Thane. Metro officials said no homes would be harmed. Whether the hearing or the study has happened was not found. The reports do not say what the line means for fishing.",
+"u": "https://indianinfrastructure.com/2026/07/24/coastal-regulation-zone-clearance-granted-to-the-thane-metro-rail-project/",
+"w": "Indian Infrastructure, on the clearances, July 2026",
+"m": [
+[
+"https://readingroomindia.substack.com/p/thanes-metro-ring-rail-will-barely",
+"Reading Room India, on the mangroves, July 2026"
 ],
 [
-"https://www.localsamosa.com/news/thane-ring-metro-12515808",
-"Local Samosa, on the ring Metro, September 2026"
+"https://www.mumbailive.com/en/civic/chendani-koliwada-residents-protest-proposed-thane-metro-route-demand-alignment-change-93056",
+"Mumbai Live, on Chendani Koliwada"
+],
+[
+"https://s9tvnews.com/latest-news-79/",
+"S9 TV News, on the hearing and study, in Marathi, August 2026"
+],
+[
+"https://www.freepressjournal.in/mumbai/thane-integral-ring-metro-pil-in-bombay-hc-challenges-tree-felling-permissions-seeks-constitution-of-tree-authority",
+"Free Press Journal, on the petition, October 2026"
+],
+[
+"https://www.freepressjournal.in/mumbai/hundreds-of-thane-residents-protest-against-12200-crore-ring-metro-project-flag-traffic-gridlock-and-environmental-concerns",
+"Free Press Journal, on the march, November 2026"
+],
+[
+"https://english.bombaysamachar.com/mumbai/thane-ring-metro-depot-tender-kasarvadavali/",
+"Bombay Samachar, on the depot, December 2026"
+],
+[
+"https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/thane-ring-metro-project-reaches-first-pillar-milestone/102527",
+"Construction World, on the first pillar, December 2026"
 ]
 ]
 },
