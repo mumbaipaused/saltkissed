@@ -71,7 +71,8 @@ header p b{color:var(--ink,#111);font-weight:400}
 #tabs a[href="#links"] img{width:76px;object-fit:contain}#lq{width:min(100%,380px)}#b-links .tools{margin-bottom:12px}
 
 /* then and now, on the cards of villages that disappeared */
-.pair{display:grid;gap:8px;margin:12px 0}.pair figure{margin:0}.pair img{display:block;width:100%;height:auto;background:#eee}.pair figcaption{font-size:14px;color:var(--soft);padding-top:3px}
+.pair{display:grid;gap:8px;margin:12px 0}.pair figure{margin:0}.pair img{display:block;width:100%;height:auto;background:#eee}.long{max-width:70ch;padding-bottom:40px}.long h3{margin:22px 0 4px;font-size:18px}.long p{margin:0 0 10px}.long .sub{color:var(--soft);font-size:14px;margin-top:14px}.long button{background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.pair figcaption{font-size:14px;color:var(--soft);padding-top:3px}
 
 /* sewage and water */
 #card .sw{display:flex;gap:9px;align-items:center;margin:4px 0;font-size:15px;line-height:1.25}#card .sw i{flex:none;width:16px;height:16px;border-radius:50%;box-sizing:border-box}

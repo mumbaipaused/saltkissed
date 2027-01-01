@@ -1682,5 +1682,47 @@
 "u": "https://archive.org/details/dli.csl.3270",
 "w": "Kolaba District Gazetteer, 1964",
 "m": []
+},
+{
+"k": "lft",
+"n": "Dungi",
+"x": 73.068,
+"y": 18.981,
+"s": "Flooded, outside the airport’s line",
+"t": "A village at the head of its own small creek, with a yard for building boats. Three researchers think it may be Dounga, a trading town in Ptolemy’s list of the second century. It is not proven.",
+"f": "It has flooded since 2018. In October 2023 a Panvel paper said it was to be moved too. What came of that has not been found.",
+"u": "https://www.academia.edu/42063315/Exploring_the_Candidacy_of_Dungi_as_the_Ptolemaic_emporium_of_Dounga",
+"w": "Raghavan, Dalal and Mundhe, India Study Centre Trust, 2019",
+"m": [
+[
+"https://www.freepressjournal.in/mumbai/navi-mumbai-dungi-village-near-proposed-international-airport-flooded-again-villagers-demand-rehabilitation",
+"Free Press Journal, July 2021"
+],
+[
+"https://www.panvelvaibhav.page/2023/10/blog-post_53.html",
+"Panvel Vaibhav, in Marathi, October 2023"
+]
+]
+},
+{
+"k": "lft",
+"n": "Cave of Keru Mata",
+"x": 73.0568,
+"y": 18.9862,
+"s": "Taken down for the airport, about 2018–19",
+"t": "A cave cut into the ridge above Dungi creek about 1,500 years ago and left unfinished. It had six pillars. Buddhist groups call it a Buddhist cave. Researchers in 2016 found no idol or writing and thought of a store, toll post or rest house. The marker is approximate.",
+"f": "The people of Vaghivali Wada kept it as the home of their goddess, Keru Mata, for 60 or 70 years.",
+"u": "https://www.academia.edu/42063315/Exploring_the_Candidacy_of_Dungi_as_the_Ptolemaic_emporium_of_Dounga",
+"w": "Raghavan, Dalal and Mundhe, India Study Centre Trust, 2019",
+"m": [
+[
+"https://www.dnaindia.com/india/report-5th-century-caves-that-will-be-lost-due-to-navi-mumbai-airport-maybe-stored-in-digital-format-2235509",
+"DNA, July 2016"
+],
+[
+"https://www.prajasattakjanata.com/2020/09/1t2yV4.html",
+"Praja Sattak Janata, in Marathi, September 2020"
+]
+]
 }
 ]

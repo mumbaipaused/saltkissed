@@ -1,5 +1,103 @@
 [
 {
+"d": "2026-12-31",
+"r": "Mumbai city",
+"n": "Fish market told to move",
+"t": "The BMC told licensed traders (335 or 360, reports differ) to leave by 20 December 2026 and shut the gates on the 21st. After clashes the mayor had them reopened on the 22nd, and said nobody would be moved until the new space at Crawford Market is ready. On the 23rd the High Court told the BMC to put a nodal officer and team on site. The BMC says the work needs up to 30 days. The sit-in, over space, air and drainage, was still on at the end of December. The fishers' union says it will also challenge the developer's tender in court. Next hearing 5 January 2027.",
+"w": [
+"Chhtrapati Shivaji Maharaj Fish Market"
+],
+"at": [
+[
+"Chhtrapati Shivaji Maharaj Fish Market",
+72.8344,
+18.9466
+]
+],
+"l": [
+[
+"https://pudhari.news/maharashtra/palghar/crawford-market-fish-market-relocation-protest-harshwardhan-sapkal-sb97",
+"Pudhari, 31 December 2026"
+],
+[
+"https://www.freepressjournal.in/mumbai/fpj-interview-wont-allow-vadhvan-port-at-any-cost-says-koli-leader-devendra-tandel-claims-over-15-lakh-livelihoods-at-stake-video",
+"Free Press Journal, 31 December 2026"
+],
+[
+"https://www.freepressjournal.in/mumbai/this-is-not-just-some-local-fish-market-csm-vendors-stand-firm-against-bmcs-relocation-plan-as-protest-enters-fifth-day",
+"Free Press Journal, 24 December 2026"
+],
+[
+"https://www.freepressjournal.in/mumbai/mumbai-fish-market-row-bombay-hc-directs-bmc-to-appoint-nodal-officer-deploy-on-site-team-to-resolve-wholesale-fish-traders-grievances",
+"Free Press Journal, 23 December 2026"
+],
+[
+"https://www.thehansindia.com/mumbai/fish-market-row-hc-slams-bmc-for-insensitivity-mayor-says-no-shifting-till-new-facility-is-ready-1154490",
+"PTI, in The Hans India, 22 December 2026"
+],
+[
+"https://marathi.freepressjournal.in/mumbai/mumbai-koli-fishermen-protest-to-continue-until-demands-met-bmc-fish-market-cleanliness-drive",
+"Free Press Journal Marathi, 25 December 2026"
+],
+[
+"https://outlookindia.com/national/who-are-the-kolis-inside-mumbais-fish-market-standoff-with-the-bmc",
+"Outlook, 23 December 2026"
+]
+],
+"k": 1
+},
+{
+"d": "2026-12-31",
+"r": "Mumbai suburbs and Uttan",
+"n": "Lost mangroves to be replaced in Palghar",
+"t": "To make up for mangroves lost to the coastal road, the BMC will pay the forest department about Rs 36.3 crore to plant 224 hectares in Palghar district. Its standing committee approved this on 30 December 2026, one paper reports, though members of several parties asked why the planting isn't in Mumbai. Officials say the city has no suitable land. 31 hectares have been planted at Bhayander, and members asked how many of those plants survive.",
+"w": [
+"Versova to Bhayandar coastal road"
+],
+"at": [],
+"l": [
+[
+"https://www.prahaar.in/2026/12/31/bmc-news-why-compensate-for-mumbais-mangroves-in-palghar-administration-questioned-by-standing-committee-over-coastal-road-project/",
+"Prahaar, 31 December 2026"
+],
+[
+"https://marathi.freepressjournal.in/mumbai/mumbai-bmc-standing-committee-questions-rs-36-crore-palghar-mangrove-plantation-proposal-for-dahisar-bhayandar-road",
+"Free Press Journal Marathi, 31 December 2026"
+],
+[
+"https://pudhari.news/maharashtra/mumbai/mumbai-coastal-road-mangrove-plantation-palghar-224-hectares-sb97",
+"Pudhari, 27 December 2026"
+]
+],
+"k": 1,
+"p": "Versova to Bhayandar coastal road"
+},
+{
+"d": "2026-12-31",
+"r": "Raigad",
+"n": "New development plans for Alibag and Poynad",
+"t": "The regional planning agency MMRDA will draw up development plans for Alibag (11 villages, for tourism and hotels) and Poynad (11 villages, for storage and trade near Dharamtar Creek), along with Neral and Karjat inland. It says wetlands, mangroves and the coast will be safeguarded. The report does not mention fishers.",
+"w": [
+"Alibag",
+"Poynad"
+],
+"at": [
+[
+"Alibag",
+72.8757,
+18.6398
+]
+],
+"l": [
+[
+"https://www.freepressjournal.in/mumbai/mmrda-to-prepare-gis-based-development-plans-for-four-growth-hubs-across-neral-karjat-alibaug-and-poynad",
+"Free Press Journal, 31 December 2026"
+]
+],
+"k": 1,
+"p": "Plans for Alibag and Poynad"
+},
+{
 "d": "2026-12-30",
 "r": "Palghar",
 "n": "Port opponents reject compensation, block trucks",
@@ -115,24 +213,6 @@
 },
 {
 "d": "2026-12-27",
-"r": "Mumbai suburbs and Uttan",
-"n": "Lost mangroves to be replaced in Palghar",
-"t": "The BMC proposes to make up for mangroves lost to the coastal road by paying the forest department about Rs 36.3 crore to plant 224 hectares in Palghar district. It says 31 hectares have been planted at Bhayander. A Congress leader in the BMC asks why the planting isn't in Mumbai's own creeks. The standing committee takes it up on 30 December 2026.",
-"w": [
-"Versova to Bhayandar coastal road"
-],
-"at": [],
-"l": [
-[
-"https://pudhari.news/maharashtra/mumbai/mumbai-coastal-road-mangrove-plantation-palghar-224-hectares-sb97",
-"Pudhari, 27 December 2026"
-]
-],
-"k": 1,
-"p": "Versova to Bhayandar coastal road"
-},
-{
-"d": "2026-12-27",
 "r": "Navi Mumbai",
 "n": "Volunteers clear 600 kg from mangroves",
 "t": "65 volunteers of the Environment Life Foundation removed about 600 kg of waste, in the 332nd week of their clean-ups.",
@@ -174,45 +254,6 @@
 ],
 "k": 1,
 "p": "Vadhavan port"
-},
-{
-"d": "2026-12-25",
-"r": "Mumbai city",
-"n": "Fish market told to move",
-"t": "The BMC told licensed traders (335 or 360, reports differ) to leave by 20 December 2026 and shut the gates on the 21st. After clashes the mayor had them reopened on the 22nd, and said nobody would be moved until the new space at Crawford Market is ready. On the 23rd the High Court told the BMC to put a nodal officer and team on site. The BMC says the work needs up to 30 days. The sit-in continues, over space, air and drainage. Next hearing 5 January 2027.",
-"w": [
-"Chhtrapati Shivaji Maharaj Fish Market"
-],
-"at": [
-[
-"Chhtrapati Shivaji Maharaj Fish Market",
-72.8344,
-18.9466
-]
-],
-"l": [
-[
-"https://www.freepressjournal.in/mumbai/this-is-not-just-some-local-fish-market-csm-vendors-stand-firm-against-bmcs-relocation-plan-as-protest-enters-fifth-day",
-"Free Press Journal, 24 December 2026"
-],
-[
-"https://www.freepressjournal.in/mumbai/mumbai-fish-market-row-bombay-hc-directs-bmc-to-appoint-nodal-officer-deploy-on-site-team-to-resolve-wholesale-fish-traders-grievances",
-"Free Press Journal, 23 December 2026"
-],
-[
-"https://www.thehansindia.com/mumbai/fish-market-row-hc-slams-bmc-for-insensitivity-mayor-says-no-shifting-till-new-facility-is-ready-1154490",
-"PTI, in The Hans India, 22 December 2026"
-],
-[
-"https://marathi.freepressjournal.in/mumbai/mumbai-koli-fishermen-protest-to-continue-until-demands-met-bmc-fish-market-cleanliness-drive",
-"Free Press Journal Marathi, 25 December 2026"
-],
-[
-"https://outlookindia.com/national/who-are-the-kolis-inside-mumbais-fish-market-standoff-with-the-bmc",
-"Outlook, 23 December 2026"
-]
-],
-"k": 1
 },
 {
 "d": "2026-12-24",
