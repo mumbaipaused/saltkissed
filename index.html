@@ -62,6 +62,8 @@ body.open header{display:none}
 @media(min-width:820px){#hero>div,#hero>a{left:36px;right:36px}.line{top:56px;right:auto!important}.line h1{font-size:120px}.line p{font-size:26px}#hero .sea-in{object-position:50% 33%}#hero #tide{max-width:620px}#atlas{padding:20px 36px 80px}.still{margin:0}.doors{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(max-width:374px){#tidesay{font-size:15px}.line p{font-size:19px}}
 @media(max-width:819px){#hero picture img{object-position:72% 62%}}
+/* lowercase for everything that is not running text, as in the titles (Gopal, 2027-01-01). Quotes, stories, captions and sources stay in sentences. */
+h1,h2,h3,header,.top,.line,#tide,#atlas,.on,.back,.flip,summary{text-transform:lowercase}.as{text-transform:none}
 </style></head><body>
 <header><a href="#start">salt kissed</a><p id="now" aria-live="off"></p></header>
 <main>
@@ -71,7 +73,7 @@ body.open header{display:none}
 <img class="sea-in" src="walk/boats-large.webp" width="1664" height="2496" alt="Fishing boats and gulls on still, high water at Versova in white haze.">
 <div class="top"><a href="#atlas">The atlas</a></div>
 <a class="line" href="#girl"><h1 id="h-start" tabindex="-1">salt kissed</h1><p>By morning the girl was gone. Then a fisherman pulled in his net.</p><span class="enter">Follow her</span></a>
-<div id="tide" hidden><p id="tidesay"></p><svg id="curve" role="img" aria-label="The tide at Versova today"></svg><p class="how">Tide calculated, not measured. <a id="shot" href="https://mumbaipaused.blogspot.com/2026/01/versova.html">Photograph, January 2026, enlarged with AI</a></p></div>
+<div id="tide" hidden><p id="tidesay"></p><svg id="curve" role="img" aria-label="The tide at Versova today"></svg><p class="how">Tide calculated, not measured. <a id="shot" href="https://mumbaipaused.blogspot.com/2026/01/versova.html">Photograph, January 2026, enlarged with <span class="as">AI</span></a></p></div>
 </div>
 <div id="atlas" tabindex="-1"><h2>an atlas of mumbai’s tideline</h2>
 <p>For people who walk the shore, starting with those who live by it.</p>
@@ -178,7 +180,7 @@ body.open header{display:none}
 <nav><a class="on" href="#start">Back to the beginning</a><a class="back" href="#facing">Back <span>to facing the sea</span></a></nav>
 <details><summary>About this page</summary><ul>
 <li>Part of <a href="atlas.html">salt kissed, an atlas of Mumbai’s tideline</a>. Written on 1 January 2027. The dated lines do not update by themselves.</li>
-<li>Photographs by Gopal MS, from <a href="https://mumbaipaused.blogspot.com/search/label/Versova">Mumbai Paused</a>. The three on the opening page were enlarged with Google’s Gemini, which left its small star in the corner.</li>
+<li>Photographs by Gopal MS, from <a href="https://mumbaipaused.blogspot.com/search/label/Versova">Mumbai Paused</a>. The three on the opening page were enlarged with Google’s Gemini.</li>
 <li>The name from visava: <a href="https://exhibits.jioinstitute.edu.in/spotlight/versova-koliwada">Jio Institute, Versova Koliwada</a>. The festival: <a href="https://exhibits.jioinstitute.edu.in/spotlight/taste-of-the-sea-versova-koli-seafood-festival">Jio Institute</a>. Narali Purnima: <a href="https://exhibits.jioinstitute.edu.in/spotlight/the-koli-festival-of-narali-purnima">Jio Institute</a>. The closed season in 2026: <a href="https://www.freepressjournal.in/mumbai/maharashtra-enforces-61-day-monsoon-fishing-ban-on-mechanised-boats-from-june-1-to-july-31-restricts-activity-within-12-nautical-miles">Free Press Journal</a>.</li>
 <li>Crabs and shells: sightings on iNaturalist, from Marine Life of Mumbai.</li>
 <li>The tide is worked out on your device for Apollo Bandar in Mumbai harbour, from <a href="https://www.academia.edu/9685509/Observed_tides_at_Mumbai_High_offshore_region_near_the_continental_shelf_break_in_the_eastern_Arabian_Sea">published measurements</a>. It came within about 20 minutes and 20 cm of a published table for January 2027. At Versova it can differ a little more, and weather changes it. Do not use it to go out to sea.</li>
@@ -189,7 +191,7 @@ body.open header{display:none}
 {const q=i=>document.getElementById(i),hero=q('hero');
 // the photograph follows the sea: boats afloat when it is in, a boat on the sand when it is out. #sea-in and #sea-out show either one
 document.addEventListener('tide',({detail:{y,next,now}})=>{const k=location.hash,inn=k==='#sea-in'||k!=='#sea-out'&&y>2.5;
-hero.className=inn?'in':'out';const a=q('shot');a.textContent=inn?'Photograph, January 2020, enlarged with AI':'Photograph, January 2026, enlarged with AI';a.href='https://mumbaipaused.blogspot.com/'+(inn?'2020/01/versova.html':'2026/01/versova.html');
+hero.className=inn?'in':'out';const a=q('shot');a.innerHTML=`Photograph, January ${inn?2020:2026}, enlarged with <span class="as">AI</span>`;a.href='https://mumbaipaused.blogspot.com/'+(inn?'2020/01/versova.html':'2026/01/versova.html');
 const at=t=>new Date(t+198e5).toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit',timeZone:'UTC'});
 q('tidesay').innerHTML=`<b>${y.toFixed(1)} m</b> at Versova, ${next.hi?'rising':'falling'} until ${at(next.t).replace(" "," ")}`});
 const below=()=>{document.body.classList.toggle('open',!!hero.offsetParent);if(location.hash==='#atlas')requestAnimationFrame(()=>requestAnimationFrame(()=>q('atlas').scrollIntoView()))};
