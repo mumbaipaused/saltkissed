@@ -78,3 +78,6 @@ header p b{color:var(--ink,#111);font-weight:400}
 #card .sw{display:flex;gap:9px;align-items:center;margin:4px 0;font-size:15px;line-height:1.25}#card .sw i{flex:none;width:16px;height:16px;border-radius:50%;box-sizing:border-box}
 #sew{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));padding-bottom:24px}#sew figure{margin:0}#sew svg{width:100%;height:auto;display:block;margin:4px 0 8px}#sew text{font:15px Arial,sans-serif;fill:#111}@media(max-width:760px){#sew text{font-size:22px}}
 #b-sew .key .c::before{background:#b3261e}#b-sew .key .l::before{background:#d18f00}#b-sew .key .u::before{background:#00857c}#b-sew .key .p::before{background:repeating-linear-gradient(135deg,#777 0 2px,#fff 2px 5px)}#b-sew .key{display:flex;flex-wrap:wrap;gap:4px 16px}
+
+/* small letters for titles, switches and buttons around the map (Gopal, 2027-01-01). Cards of one place, lists of places, running text and names on the map keep their capitals. */
+.seg button,#newsplay,#ylab,#layers label span,.wrap h3,#lgo button,#card:not(:has(#back)) :is(h2,h3){text-transform:lowercase}
