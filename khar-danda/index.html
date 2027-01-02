@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>A walk through Khar Danda</title>
+<meta name="description" content="Khar is salt. Danda is a bar of sand. A walk through a fishing village in Mumbai, in twelve short stops.">
+<meta property="og:type" content="website"><meta property="og:title" content="khar danda"><meta property="og:description" content="Khar is salt. Danda is a bar of sand. A walk through a fishing village in Mumbai, in twelve short stops.">
+<meta property="og:url" content="https://mumbaipaused.github.io/saltkissed/khar-danda/"><meta property="og:image" content="https://mumbaipaused.github.io/saltkissed/khar-danda/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/webp" href="../art/crab.webp">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+/* Mumbai Paused look: white, black Arial, lowercase titles, one orange. */
+:root{--ink:#111;--soft:#5e5e5e;--line:#ddd;--on:#e84e00;--sea:#1f5f7a}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:18px/1.6 Arial,Helvetica,"Liberation Sans",sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{text-decoration-color:var(--on)}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--on);outline-offset:3px}h1:focus,h2:focus{outline:0}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px;padding:0 20px;font-size:15px}
+header a{font-weight:700;letter-spacing:-.02em;text-decoration:none;padding:12px 0}header p{margin:0;color:var(--sea);text-align:right;line-height:1.25}
+h1,h2{margin:0 0 18px;line-height:1.05;letter-spacing:-.035em}h1{font-size:52px}h2{font-size:36px}h3{margin:36px 0 10px;font-size:22px;letter-spacing:-.02em;line-height:1.2}
+figure{margin:0}figure img{display:block;width:100%;height:auto;background:#eee}
+@media(max-width:819px){#start figure img{height:54svh;object-fit:cover;object-position:50% 42%}}
+figcaption{padding:8px 20px 0;color:var(--soft);font-size:14px;line-height:1.4}
+.none{display:grid;place-items:center;min-height:34svh;padding:20px;border-block:1px solid var(--line);color:var(--soft)}.none p{margin:0}
+.say{padding:28px 20px 72px;max-width:640px}.say p{margin:0 0 18px}.say ul{margin:0 0 18px;padding-left:20px}.say li{margin-bottom:8px}
+.late{padding-top:16px;border-top:1px solid var(--line)}
+nav{margin:34px 0 40px}nav a{display:block}
+.on{padding:15px 18px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700}.on span{font-weight:400}.on:hover{background:#c44200}
+.back{padding:14px 0;color:var(--soft);font-size:16px}
+.here{position:relative;overflow:hidden;height:250px;background:#c9dfe8}.here img{position:absolute;max-width:none;height:auto}
+.here i{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px;border-radius:50%;background:var(--on);border:3px solid #fff;box-shadow:0 0 0 1px #111}
+.flip{min-height:44px;padding:0 14px;border:1px solid var(--ink);background:#fff;font-size:15px}.flip:hover{border-color:var(--on)}.here .flip{position:absolute;right:0;bottom:0;border-width:1px 0 0 1px}
+.whole{position:relative}.whole a{position:absolute;width:30px;height:30px;margin:-15px}.whole a::after{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--on);border:2px solid #fff;box-shadow:0 0 0 1px #111}.whole a:hover::after{background:#111}
+.map .flip{margin-right:8px}
+details{margin-top:16px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}summary{padding:13px 0;cursor:pointer;color:var(--soft)}details a{overflow-wrap:anywhere}
+#tidesay{margin-bottom:6px}#curve{display:block;width:100%;height:120px;overflow:visible}#curve text{font:14px Arial,sans-serif;fill:var(--sea)}
+.seasons{color:var(--soft);font-size:16px}.seasons button{min-height:44px;margin-right:18px;padding:0;border:0;background:none;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:5px}.seasons button[aria-pressed=true]{color:var(--ink);text-decoration-color:var(--on);text-decoration-thickness:2px}
+.door{font-size:16px;color:var(--soft)}
+@media(min-width:820px){header{padding:0 36px}.stop{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0 56px;align-items:start;padding:0 36px;max-width:1400px}
+figure{position:sticky;top:20px}figure>img{width:auto;max-width:100%;max-height:calc(100svh - 110px)}figcaption{padding-inline:0}.say{padding:0 0 80px;max-width:560px}h1{font-size:76px}h2{font-size:46px}.none{min-height:70svh}}
+.whole img.then{position:absolute;inset:0}
+/* a fact linked to its source inside the story: a faint line, so it does not crowd the reading */
+.in{text-decoration-color:#b5b5b5;text-decoration-thickness:1px;text-underline-offset:4px}.in:hover{text-decoration-color:var(--on)}
+/* the door to the neighbour's story, in the other walk */
+.shelf{display:block;margin:0 0 34px;padding:16px 0;border-block:1px solid var(--line);text-decoration:none;font-size:16px;line-height:1.4;color:var(--soft)}.shelf b{display:block;color:var(--ink);font-size:20px;letter-spacing:-.02em;text-decoration:underline;text-decoration-color:var(--on);text-decoration-thickness:2px;text-underline-offset:5px}.shelf:hover b{text-decoration-color:currentColor}
+/* Danda adds to the Versova look: small letters and a second photograph inside a story. */
+h1,h2,h3,header,.on,.back,.flip,summary,.seasons button,.shelf b{text-transform:lowercase}
+.more{margin:26px 0}.more img{display:block;width:100%;height:auto}.more small{display:block;padding-top:8px;color:var(--soft);font-size:14px;line-height:1.4}
+.seasons button{font-size:16px}
+@media(min-width:820px){.more{position:static}.more img{max-height:none}}
+/* a link to a stop lands at the very top of the page */
+.stop{scroll-margin-top:60px}
+</style></head><body>
+<header><a href="#start">khar danda</a><p id="now" aria-live="off"></p></header>
+<main>
+<section id="start" class="stop" aria-labelledby="h-start">
+<figure data-season="winter"><img src="img/57.webp" width="1024" height="683" alt="A man sleeps in a bathtub on a stony shore at low tide, one arm over his eyes."><figcaption>Danda, January 2020. <a href="https://mumbaipaused.blogspot.com/2020/01/khar-danda.html">Mumbai Paused</a></figcaption></figure><figure data-season="summer" hidden><img src="img/83.webp" width="1024" height="1024" alt="Children wade in a pool on a wide shore at low tide, with boats far out."><figcaption>Danda, March 2020. <a href="https://mumbaipaused.blogspot.com/2020/03/dhanda.html">Mumbai Paused</a></figcaption></figure><figure data-season="rains" hidden><img src="img/238.webp" width="1024" height="683" alt="Sun through dark cloud over rough water, with a half-built pier along the shore."><figcaption>Danda, July 2026. <a href="https://mumbaipaused.blogspot.com/2026/07/danda.html">Mumbai Paused</a></figcaption></figure><figure data-season="return" hidden><img src="img/94.webp" width="1024" height="683" alt="A silver fish floats in clear brown water over stones."><figcaption>Khar Danda, October 2021. <a href="https://mumbaipaused.blogspot.com/2021/10/khar-danda.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h1 id="h-start" tabindex="-1">khar danda</h1>
+<p>Khar is salt. Danda is <a class="in" href="https://mumbaipaused.substack.com/p/salt-kissed-07-khar-danda">a bar of sand</a>.</p>
+<p>A village stands on it. There are twelve places to stop.</p>
+<p data-season="winter">Mornings are cool. The boats are out. There is time to lie down.</p><p data-season="summer" hidden>It is hot, and the sea goes a long way out. Motor boats stop on 1 June.</p><p data-season="rains" hidden>The sea is closed while the fish breed. Motor boats wait for August.</p><p data-season="return" hidden>The boats have gone back. Something silver comes in with the tide.</p>
+<div id="tide" hidden><p id="tidesay"></p><svg id="curve" role="img" aria-label="The tide today"></svg></div>
+<nav><a class="on" href="#marigolds">Begin <span>at the drying ground</span></a></nav>
+<p class="seasons">See it in another season<br><button type="button" id="s-winter" data-go="winter">Winter</button><button type="button" id="s-summer" data-go="summer">Summer</button><button type="button" id="s-rains" data-go="rains">The rains</button><button type="button" id="s-return" data-go="return">The return</button></p>
+<p class="door">Part of <a href="../">salt kissed</a></p>
+</div></section>
+<section id="marigolds" class="stop" aria-labelledby="h-marigolds">
+<figure><img src="img/32.webp" width="1024" height="683" alt="A white grave by the roadside with fresh marigolds on its stone."><figcaption>By the drying ground, February 2017. <a href="https://mumbaipaused.blogspot.com/2017/02/sangeet-samrat-naushad-ali-road.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-marigolds" tabindex="-1">marigolds</h2>
+<p>Bapu died on a Sunday in January 1979. <a class="in" href="https://mumbaipaused.substack.com/p/salt-kissed-07-khar-danda" title="Gopal MS, Salt Kissed 07: Khar Danda, June 2025">His stone is in Gujarati.</a></p><p>Beside him was open ground, wide enough to dry a village’s fish.</p><p>Somebody still brought him flowers.</p>
+<p class="late"><b>March 2026.</b> Two fishers’ societies asked the High Court to keep builders off part of this ground. <a class="in" href="https://www.etvbharat.com/mr/state/bombay-high-court-refused-to-gant-any-relief-to-fisherman-society-over-land-dispute-with-sra-at-khardanda-maharashtra-news-mhs26031700951" title="ETV Bharat, on the judgment of 16 March 2026, in Marathi">It sent them to another court.</a></p>
+<nav><a class="on" href="#strings">Walk on <span>to under the strings</span></a><a class="back" href="#start">Back <span>to the beginning</span></a></nav>
+<a class="shelf" href="../#racks">They are short of ground there too<b>where the fish dries, at vesave</b></a>
+<div class="here" data-x="45.45" data-y="66.08"></div>
+<details><summary>Who told this</summary><ul><li><a href="https://mumbaipaused.substack.com/p/salt-kissed-07-khar-danda">Gopal MS, Salt Kissed 07: Khar Danda, June 2025</a></li><li><a href="https://www.etvbharat.com/mr/state/bombay-high-court-refused-to-gant-any-relief-to-fisherman-society-over-land-dispute-with-sra-at-khardanda-maharashtra-news-mhs26031700951">ETV Bharat, on the judgment of 16 March 2026, in Marathi</a></li><li><a href="https://icsf.net/newss/maharashtra-kolis-move-hc-over-tagging-of-fish-drying-area-as-slum/">Hindustan Times, October 2025, copied by ICSF</a></li></ul></details></div></section><section id="strings" class="stop" aria-labelledby="h-strings">
+<figure><img src="img/106.webp" width="1024" height="1536" alt="A bronze man sits with a long stringed instrument across his lap and marigolds round his neck. A banyan stands behind him."><figcaption>At the Dandeshwar temple, June 2025. <a href="https://mumbaipaused.blogspot.com/2025/06/dhanda-village.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-strings" tabindex="-1">under the strings</h2>
+<p>The stone gives his name, Mahadev Buva Dandekar. Nothing on this side says what he sang.</p><div class="more"><img src="img/102.webp" width="1024" height="683" alt="A cat looks out from under the neck of the bronze instrument."><small>The same day. <a href="https://mumbaipaused.blogspot.com/2025/06/dhanda-village.html">Mumbai Paused</a></small></div><p>Someone has moved in.</p><p><a class="in" href="https://mumbaipaused.blogspot.com/2025/06/dhanda-village.html" title="Mumbai Paused, Dhanda Village, June 2025">The lane from here into the village</a> is M Dandekar Marg.</p>
+
+<nav><a class="on" href="#three">Walk on <span>to three in the morning</span></a><a class="back" href="#marigolds">Back <span>to marigolds</span></a></nav>
+<a class="shelf" href="../#lanes">More names, and who left them<b>lanes that remember, at vesave</b></a>
+<div class="here" data-x="49.09" data-y="58.89"></div>
+<details><summary>Who told this</summary><ul><li><a href="https://mumbaipaused.blogspot.com/2025/06/dhanda-village.html">Mumbai Paused, Dhanda Village, June 2025</a></li><li><a href="https://www.openstreetmap.org/#map=17/19.0770/72.8235">OpenStreetMap, for the names of lanes and piers</a></li></ul></details></div></section><section id="three" class="stop" aria-labelledby="h-three">
+<figure><img src="img/125.webp" width="1024" height="1365" alt="An egret walks down the wet middle aisle of an empty market hall."><figcaption>Danda fish market, June 2025. <a href="https://mumbaipaused.blogspot.com/2025/06/dhanda-village.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-three" tabindex="-1">three in the morning</h2>
+<p><a class="in" href="https://icsf.net/newss/maharashtra-lives-of-koli-women-at-khar-danda-indoor-fish-market-in-mumbai/" title="Local Samosa, on the fish market, March 2023, copied by ICSF">The women are up</a>, and off to the docks to buy.</p><p>By one in the afternoon they have sold what they can. The egret has the place to itself until seven.</p><p>Suman was eleven when her grandmother sent her here to learn. That was more than forty years ago.</p>
+
+<nav><a class="on" href="#sunglasses">Walk on <span>to sunglasses</span></a><a class="back" href="#strings">Back <span>to under the strings</span></a></nav>
+<a class="shelf" href="../#before-light">Other women, the same hour<b>before it is light, at vesave</b></a>
+<div class="here" data-x="47.27" data-y="56.32"></div>
+<details><summary>Who told this</summary><ul><li><a href="https://icsf.net/newss/maharashtra-lives-of-koli-women-at-khar-danda-indoor-fish-market-in-mumbai/">Local Samosa, on the fish market, March 2023, copied by ICSF</a></li></ul></details></div></section><section id="sunglasses" class="stop" aria-labelledby="h-sunglasses">
+<figure><img src="img/25.webp" width="1024" height="640" alt="Women dance in a lane with their arms raised. One wears dark glasses, green bangles and a pale yellow sari."><figcaption>Ram Mandir Road, December 2016. <a href="https://mumbaipaused.blogspot.com/2016/12/ram-mandir-road-khar-dhanda-village.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-sunglasses" tabindex="-1">sunglasses</h2>
+<p><a class="in" href="https://mumbaipaused.blogspot.com/2016/12/ram-mandir-road-khar-dhanda-village.html" title="Mumbai Paused, Ram Mandir Road, December 2016">One Sunday the lane filled with women.</a> A wedding, I think. I never did work out the ritual. Nobody was in a hurry.</p><p>In 1882 <a class="in" href="https://archive.org/details/dli.csl.3323" title="Thana District Gazetteer, 1882, places of interest, under Bandra">a British book</a> called the people of Danda vigorous, well-to-do and fond of a drink.</p><p>It does not mention the dancing.</p>
+
+<nav><a class="on" href="#early-fire">Walk on <span>to the fire that comes early</span></a><a class="back" href="#three">Back <span>to three in the morning</span></a></nav>
+
+<div class="here" data-x="53.64" data-y="42.45"></div>
+<details><summary>Who told this</summary><ul><li><a href="https://mumbaipaused.blogspot.com/2016/12/ram-mandir-road-khar-dhanda-village.html">Mumbai Paused, Ram Mandir Road, December 2016</a></li><li><a href="https://archive.org/details/dli.csl.3323">Thana District Gazetteer, 1882, places of interest, under Bandra</a></li></ul></details></div></section><section id="early-fire" class="stop" aria-labelledby="h-early-fire">
+<figure class="none"><p>There is no picture for this one.</p></figure>
+<div class="say"><h2 id="h-early-fire" tabindex="-1">the fire that comes early</h2>
+<p>One year, under the British, there was no wood for the Holi fire.</p><p>There were logs lying across a well.</p><p><a class="in" href="https://www.freepressjournal.in/mumbai/mumbai-koli-communitys-unique-15-day-holi-celebrations" title="Free Press Journal, March 2024, as told by Bhagwan Dandekar of Khar Danda">For those logs the village lost two days of its festival.</a></p><p>The British have gone. Varin Pada still lights its fire two days before everyone else.</p><p>The ash goes to the sea.</p>
+
+<nav><a class="on" href="#blue-eyes">Walk on <span>to blue eyes</span></a><a class="back" href="#sunglasses">Back <span>to sunglasses</span></a></nav>
+<a class="shelf" href="../#no-looking-back">Another night the village keeps<b>the night nobody looks back, at vesave</b></a>
+<div class="here" data-x="44.09" data-y="50.67"></div>
+<details><summary>Who told this</summary><ul><li><a href="https://www.freepressjournal.in/mumbai/mumbai-koli-communitys-unique-15-day-holi-celebrations">Free Press Journal, March 2024, as told by Bhagwan Dandekar of Khar Danda</a></li></ul></details></div></section><section id="blue-eyes" class="stop" aria-labelledby="h-blue-eyes">
+<figure><img src="img/171.webp" width="1024" height="1536" alt="A boulder painted bright orange-red, with wide blue eyes and a curled moustache, under a dark sky."><figcaption>Danda, June 2025. <a href="https://mumbaipaused.blogspot.com/2025/06/dhanda-khar.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-blue-eyes" tabindex="-1">blue eyes</h2>
+<p><a class="in" href="https://mumbaipaused.substack.com/p/salt-kissed-07-khar-danda" title="Gopal MS, Salt Kissed 07: Khar Danda, June 2025">The rock is old.</a> The eyes are new. He minds the breakwater.</p><div class="more"><img src="img/243.webp" width="1024" height="1536" alt="A smaller red rock with grey eyes and a moustache sits on marble, in front of a black and gold name board."><small>Danda, July 2026. <a href="https://mumbaipaused.blogspot.com/2026/07/danda.html">Mumbai Paused</a></small></div><p>This one is Bhavanya Kaka. Kaka is an uncle. A family <a class="in" href="https://mumbaipaused.blogspot.com/2026/07/danda.html" title="Mumbai Paused, Danda, July 2026: the boards name the Bobdi family, January 2022 and Narali Purnima, 8 August 2025">gave him marble</a>, and dressed him up on the full moon when the boats go back to sea.</p><p>There must be a story.</p>
+
+<nav><a class="on" href="#two-in-a-boat">Walk on <span>to two in a boat</span></a><a class="back" href="#early-fire">Back <span>to the fire that comes early</span></a></nav>
+<a class="shelf" href="../#girl">Someone else who watches over a village<b>the girl on the shore, at vesave</b></a>
+
+<details><summary>Who told this</summary><ul><li><a href="https://mumbaipaused.substack.com/p/salt-kissed-07-khar-danda">Gopal MS, Salt Kissed 07: Khar Danda, June 2025</a></li><li><a href="https://mumbaipaused.blogspot.com/2026/07/danda.html">Mumbai Paused, Danda, July 2026: the boards name the Bobdi family, January 2022 and Narali Purnima, 8 August 2025</a></li></ul></details></div></section><section id="two-in-a-boat" class="stop" aria-labelledby="h-two-in-a-boat">
+<figure><img src="img/168.webp" width="1024" height="683" alt="Two people in a small blue boat on a grey sea. One holds up a long pole."><figcaption>A boat off Danda, June 2025. <a href="https://mumbaipaused.blogspot.com/2025/06/dhanda-khar.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-two-in-a-boat" tabindex="-1">two in a boat</h2>
+<p><a class="in" href="https://exhibits.jioinstitute.edu.in/spotlight/fishing-through-the-generations-a-father-son-story-from-khar-danda" title="Jio Institute, Rakesh and Rahul Bhalia of Khar Danda">Rakesh began with wooden oars.</a> When an oar wears out, he makes another.</p><p>His son Rahul left school at ten to come with him. One steers. One minds the nets.</p><p>They are gone by five. The two in this picture may be somebody else.</p>
+
+<nav><a class="on" href="#small-well">Walk on <span>to the smallest well</span></a><a class="back" href="#blue-eyes">Back <span>to blue eyes</span></a></nav>
+<a class="shelf" href="../#facing">What a grandfather said about lions<b>facing the sea, at vesave</b></a>
+
+<details><summary>Who told this</summary><ul><li><a href="https://exhibits.jioinstitute.edu.in/spotlight/fishing-through-the-generations-a-father-son-story-from-khar-danda">Jio Institute, Rakesh and Rahul Bhalia of Khar Danda</a></li></ul></details></div></section><section id="small-well" class="stop" aria-labelledby="h-small-well">
+<figure><img src="img/99.webp" width="1024" height="1365" alt="A low round well, no wider than a bucket or two, in a lane near the shore."><figcaption>Khar Danda, June 2025. <a href="https://mumbaipaused.blogspot.com/2025/06/khar-dhanda_7.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-small-well" tabindex="-1">the smallest well</h2>
+<p><a class="in" href="https://mumbaipaused.substack.com/p/salt-kissed-07-khar-danda" title="Gopal MS, Salt Kissed 07: Khar Danda, June 2025">The smallest I have seen in Mumbai.</a> The sea is just there.</p><p>I am not sure anyone drinks from it. In the lanes the water comes in big blue bottles.</p>
+
+<nav><a class="on" href="#red-sea">Walk on <span>to the day the sea was red</span></a><a class="back" href="#two-in-a-boat">Back <span>to two in a boat</span></a></nav>
+<a class="shelf" href="../#coin">When you could see to the bottom<b>a coin in the creek, at vesave</b></a>
+
+<details><summary>Who told this</summary><ul><li><a href="https://mumbaipaused.substack.com/p/salt-kissed-07-khar-danda">Gopal MS, Salt Kissed 07: Khar Danda, June 2025</a></li></ul></details></div></section><section id="red-sea" class="stop" aria-labelledby="h-red-sea">
+<figure><img src="img/38.webp" width="1024" height="1365" alt="The sea is bright pink-red where it breaks over dark stones."><figcaption>Patil Wadi, November 2019. <a href="https://mumbaipaused.blogspot.com/2019/11/patil-wadi-danda.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-red-sea" tabindex="-1">the day the sea was red</h2>
+<p><a class="in" href="https://mumbaipaused.blogspot.com/2019/11/patil-wadi-danda.html" title="Mumbai Paused, Patil Wadi, Danda, November 2019">It was carpets.</a></p><p>They are washed here, and laid out on the stones to dry.</p><p>If you fly out of Mumbai towards the west, look down.</p>
+
+<nav><a class="on" href="#footbridge">Walk on <span>to the dog on the bridge</span></a><a class="back" href="#small-well">Back <span>to the smallest well</span></a></nav>
+
+<div class="here" data-x="48.64" data-y="30.63"></div>
+<details><summary>Who told this</summary><ul><li><a href="https://mumbaipaused.blogspot.com/2019/11/patil-wadi-danda.html">Mumbai Paused, Patil Wadi, Danda, November 2019</a></li></ul></details></div></section><section id="footbridge" class="stop" aria-labelledby="h-footbridge">
+<figure><img src="img/234.webp" width="1024" height="1536" alt="A dog lies in the middle of a long yellow footbridge between white steel frames."><figcaption>The footbridge, July 2026. <a href="https://mumbaipaused.blogspot.com/2026/07/danda.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-footbridge" tabindex="-1">the dog on the bridge</h2>
+<p>Danda ends here. Over there is Juhu.</p><p><a class="in" href="https://zenodo.org/records/8387943" title="Survey of India map of 1925, from John Brown’s scans">On the map of 1925</a> there is no bridge, only marsh, and a village on a point with the sea on one side.</p><p>Go round the dog.</p>
+
+<nav><a class="on" href="#hockey">Walk on <span>to sunday</span></a><a class="back" href="#red-sea">Back <span>to the day the sea was red</span></a></nav>
+<a class="shelf" href="../#crossing">Where a boat does this work<b>the crossing, at vesave</b></a>
+<div class="here" data-x="52.27" data-y="32.68"></div>
+<details><summary>Who told this</summary><ul><li><a href="https://zenodo.org/records/8387943">Survey of India map of 1925, from John Brown’s scans</a></li><li><a href="https://mumbaipaused.substack.com/p/salt-kissed-07-khar-danda">Gopal MS, Salt Kissed 07: Khar Danda, June 2025</a></li></ul></details></div></section><section id="hockey" class="stop" aria-labelledby="h-hockey">
+<figure><img src="img/88.webp" width="1024" height="683" alt="Men play hockey on a wide brown beach. A boat lies tilted at the edge of the sea."><figcaption>Beach hockey, September 2021. <a href="https://mumbaipaused.blogspot.com/2021/09/khar-danda.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-hockey" tabindex="-1">sunday</h2>
+<p>Some places have cricket.</p><p><a class="in" href="https://mumbaipaused.substack.com/p/salt-kissed-07-khar-danda" title="Gopal MS, Salt Kissed 07: Khar Danda, June 2025">Danda has hockey</a>, when the tide gives back the field.</p>
+
+<nav><a class="on" href="#pillars">Walk on <span>to iron in the sand</span></a><a class="back" href="#footbridge">Back <span>to the dog on the bridge</span></a></nav>
+<a class="shelf" href="../#sand">Gilli danda, with a tennis ball<b>on the sand, at vesave</b></a>
+<div class="here" data-x="55.0" data-y="26.52"></div>
+<details><summary>Who told this</summary><ul><li><a href="https://mumbaipaused.substack.com/p/salt-kissed-07-khar-danda">Gopal MS, Salt Kissed 07: Khar Danda, June 2025</a></li></ul></details></div></section><section id="pillars" class="stop" aria-labelledby="h-pillars">
+<figure><img src="img/197.webp" width="1024" height="683" alt="Young men walk on a grey beach. Behind them stands a long row of steel piles and a crane."><figcaption>Danda, July 2026. <a href="https://mumbaipaused.blogspot.com/2026/07/danda.html">Mumbai Paused</a></figcaption></figure>
+<div class="say"><h2 id="h-pillars" tabindex="-1">iron in the sand</h2>
+<p>The sea link is coming ashore. The games go on where it isn’t.</p>
+<p class="late"><b>November 2026.</b> Money was offered once. <a class="in" href="https://www.seaandjob.com/fishers-hit-by-versova-bandra-sea-link-refuse-compensation-at-2023-gr-rates/" title="Sea and Job, November 2026, on the Versova to Bandra sea link: 1,637 fishers affected, 864 of them at Khar Danda">The fishers asked to be paid for every year of the work.</a></p>
+<nav><a class="on" href="#go">Walk on <span>to go and see</span></a><a class="back" href="#hockey">Back <span>to sunday</span></a></nav>
+<a class="shelf" href="../#wall">What else has been put on the sand<b>the wall, at vesave</b></a>
+<div class="here" data-x="57.73" data-y="19.32"></div>
+<details><summary>Who told this</summary><ul><li><a href="https://www.seaandjob.com/fishers-hit-by-versova-bandra-sea-link-refuse-compensation-at-2023-gr-rates/">Sea and Job, November 2026, on the Versova to Bandra sea link: 1,637 fishers affected, 864 of them at Khar Danda</a></li></ul></details></div></section>
+<section id="go" class="stop" aria-labelledby="h-go">
+<figure class="map"><div class="whole"><img src="img/map-now.webp" width="1300" height="1217" alt="Map of Khar Danda today, with nine places of the walk"><img class="then" src="img/map-1925.webp" width="1300" height="1217" alt="The same ground on the Survey of India map of 1924–25, with Danda on a point between rocks and marsh" hidden><a href="#marigolds" style="left:45.45%;top:66.08%" aria-label="marigolds" title="marigolds"></a><a href="#strings" style="left:49.09%;top:58.89%" aria-label="under the strings" title="under the strings"></a><a href="#three" style="left:47.27%;top:56.32%" aria-label="three in the morning" title="three in the morning"></a><a href="#sunglasses" style="left:53.64%;top:42.45%" aria-label="sunglasses" title="sunglasses"></a><a href="#early-fire" style="left:44.09%;top:50.67%" aria-label="the fire that comes early" title="the fire that comes early"></a><a href="#red-sea" style="left:48.64%;top:30.63%" aria-label="the day the sea was red" title="the day the sea was red"></a><a href="#footbridge" style="left:52.27%;top:32.68%" aria-label="the dog on the bridge" title="the dog on the bridge"></a><a href="#hockey" style="left:55.0%;top:26.52%" aria-label="sunday" title="sunday"></a><a href="#pillars" style="left:57.73%;top:19.32%" aria-label="iron in the sand" title="iron in the sand"></a></div><figcaption><button type="button" id="whole-map" class="flip" aria-pressed="false">See 1925</button> Nine of the twelve places, close but not exact. The painted rocks, the well and the boat are for you to find.</figcaption></figure>
+<div class="say"><h2 id="h-go" tabindex="-1">go and see</h2>
+<div id="lows" hidden><p>The next low tides in daylight:</p><ul></ul></div>
+<p>Begin at the temple an hour before. Look for the cat.</p>
+<p>People live and work here. Ask before you take a picture. If you cook, buy fish.</p>
+<h3>still to be told</h3>
+<p>What Mahadev Buva sang. What Bhavanya Kaka did. Which well it was.</p>
+<p>If you are from Danda, you may know.</p>
+<h3>next on the shelf</h3>
+<a class="shelf" href="../#girl">Up the coast, a girl was found alone on a beach. By morning she was gone.<b>vesave</b></a>
+<nav><a class="on" href="#start">Back to the beginning</a><a class="back" href="#pillars">Back <span>to iron in the sand</span></a></nav>
+<details><summary>About this page</summary><ul>
+<li>Part of <a href="../atlas.html">salt kissed, an atlas of Mumbai’s tideline</a>. Written on 2 January 2027. The dated lines do not update by themselves. This page collects nothing.</li>
+<li>Photographs by Gopal MS, from <a href="https://mumbaipaused.blogspot.com/search?q=danda">Mumbai Paused</a>.</li>
+<li>Closed season, from 2026: <a href="https://www.freepressjournal.in/mumbai/maharashtra-enforces-61-day-monsoon-fishing-ban-on-mechanised-boats-from-june-1-to-july-31-restricts-activity-within-12-nautical-miles">Free Press Journal</a>.</li>
+<li>The tide is worked out on your device for Apollo Bandar in Mumbai harbour, from <a href="https://www.academia.edu/9685509/Observed_tides_at_Mumbai_High_offshore_region_near_the_continental_shelf_break_in_the_eastern_Arabian_Sea">published measurements</a>. At Danda it can differ by some minutes, and weather changes it. Do not use it to go out to sea.</li>
+<li>Map of today: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors and <a href="https://overturemaps.org">Overture Maps</a>. Map of 1925: Survey of India, from <a href="https://zenodo.org/records/8387943">John Brown’s scans</a> (CC BY 4.0). It can sit up to 130 metres off today’s ground.</li></ul></details>
+</div></section>
+</main>
+<script>
+{
+history.scrollRestoration='manual';
+// sources open in a new tab, so the reader keeps their place
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="http"]');if(a){a.target='_blank';a.rel='noopener'}},true);
+const $=i=>document.getElementById(i),all=(q,r=document)=>[...r.querySelectorAll(q)];
+// one place at a time; the address keeps your place
+const stops=all('.stop');
+function show(first){const k=location.hash.slice(1),s=stops.find(s=>s.id===k)||stops[0];
+  for(const o of stops)o.hidden=o!==s;
+  scrollTo(0,0);if(first)requestAnimationFrame(()=>scrollTo(0,0));else s.querySelector('h1,h2').focus({preventScroll:true});
+  const h=s.querySelector('.here');if(h&&!h.firstChild)here(h);if(s.id==='start')tide()}
+// where you are, today and in 1925
+function here(h){const Z=2.6;h.innerHTML='<img src="img/map-now.webp" alt="Map of this place today"><img class="then" src="img/map-1925.webp" alt="The same place on the map of 1925" hidden><i></i><button type="button" class="flip" aria-pressed="false">See 1925</button>';
+  const b=h.querySelector('button');b.id='map-'+h.closest('section').id;
+  for(const m of all('img',h)){m.style.width=Z*100+'%';const put=()=>{const w=h.clientWidth,H=h.clientHeight,W=w*Z,G=W*1217/1300;m.style.left=Math.min(0,Math.max(w-W,w/2-W*h.dataset.x/100))+'px';m.style.top=Math.min(0,Math.max(H-G,H/2-G*h.dataset.y/100))+'px'};put();addEventListener('resize',put)}
+  flip(b,h)}
+function flip(b,box){b.onclick=()=>{const t=box.querySelector('.then'),on=t.hidden;t.hidden=!on;b.textContent=on?'See today':'See 1925';b.setAttribute('aria-pressed',on)}}
+flip($('whole-map'),document.querySelector('.whole'));
+// the tide at Apollo Bandar: size in metres and lag in degrees (Indian time) of its seven largest parts; K2 and P1 are estimated from S2 and K1
+const A={M2:[1.23,345,28.984104],S2:[.48,25,30],N2:[.29,326,28.43973],K1:[.42,55,15.041069],O1:[.2,52,13.943036],K2:[.13,25,30.082137],P1:[.14,55,14.958931]},R=Math.PI/180;
+function level(ms){const T=(ms/864e5-10957.5)/36525,s=218.3164477+481267.88123421*T,h=280.4664567+36000.76982779*T,p=83.3532465+4069.0137287*T,N=(125.0445479-1934.1362891*T)*R,u=(ms%864e5)/36e5*15,c=Math.cos(N),n=Math.sin(N);
+  const P={M2:[1-.037*c,2*(u+h-s)-2.1*n],S2:[1,2*u],N2:[1-.037*c,2*u+2*h-3*s+p-2.1*n],K1:[1.006+.115*c,u+h+90-8.9*n],O1:[1.009+.187*c,u+h-2*s+270+10.8*n],K2:[1.024+.286*c,2*(u+h)-17.7*n],P1:[1,u-h+270]};
+  let y=2.51;for(const k in A){const[a,g,v]=A[k],[f,q]=P[k];y+=f*a*Math.cos((q-g+5.5*v)*R)}return y}
+const MIN=6e4,IST=330*MIN;
+function turns(a,b){a=Math.ceil(a/MIN/5)*5*MIN;const o=[];let p=level(a-5*MIN),q=level(a);for(let t=a;t<b;t+=5*MIN){const r=level(t+5*MIN);if(q>p&&q>=r)o.push({t,y:q,hi:true});if(q<p&&q<=r)o.push({t,y:q,hi:false});p=q;q=r}return o}
+const clock=t=>{const d=new Date(t+IST),h=d.getUTCHours(),m=Math.round(d.getUTCMinutes()/5)*5%60;return `${h%12||12}:${String(m).padStart(2,'0')} ${h<12?'am':'pm'}`};
+const day=t=>new Date(t+IST).toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'});
+function tide(){const now=Date.now(),start=Math.floor((now+IST)/864e5)*864e5-IST,next=turns(now,now+15*36e5)[0],y=level(now);
+  const dir=next.hi?'coming in':'going out';
+  $('now').textContent=`The sea is ${dir}. ${next.hi?'High':'Low'} at ${clock(next.t)}`;
+  $('tidesay').textContent=`It is ${clock(now)} there. The sea is ${dir}, and turns at about ${clock(next.t)}.`;
+  $('tide').hidden=false;document.dispatchEvent(new CustomEvent('tide',{detail:{y,next,now}}));
+  const g=$('curve'),W=g.clientWidth,H=g.clientHeight||120;if(!W)return;const X=t=>(t-start)/864e5*W,Y=v=>H-26-v/5*(H-50);
+  let d='';for(let t=start;t<=start+864e5;t+=15*MIN)d+=(d?'L':'M')+X(t).toFixed(1)+' '+Y(level(t)).toFixed(1);
+  g.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  g.innerHTML=`<path d="${d}V${H}H0Z" fill="#c9dfe8"/><path d="${d}" fill="none" stroke="#1f5f7a" stroke-width="2"/>`+turns(start,start+864e5).map(e=>`<text x="${Math.min(W-(g.dataset.m?50:28),Math.max(g.dataset.m?50:28,X(e.t)))}" y="${Y(e.y)+(e.hi?-10:22)}" text-anchor="middle">${clock(e.t)}${g.dataset.m?`, ${e.y.toFixed(1)} m`:''}</text>`).join('')+`<circle cx="${X(now)}" cy="${Y(y)}" r="7" fill="#e84e00" stroke="#fff" stroke-width="2"/>`}
+function lows(){const now=Date.now(),L=turns(now,now+12*864e5).filter(e=>{const h=new Date(e.t+IST).getUTCHours();return !e.hi&&h>=7&&h<18}).slice(0,4),u=$('lows').querySelector('ul');
+  u.replaceChildren(...L.map(e=>{const l=document.createElement('li');l.textContent=`${day(e.t)}, about ${clock(e.t)}${e.y<.6?'. The sea goes far out':''}`;return l}));$('lows').hidden=false}
+// the season there now, or the one you ask for
+const mo=new Date(Date.now()+IST).getUTCMonth(),cur=mo>9||mo<2?'winter':mo<5?'summer':mo<7?'rains':'return';
+function season(k){for(const x of all('[data-season]'))x.hidden=x.dataset.season!==k;for(const b of all('[data-go]'))b.setAttribute('aria-pressed',b.dataset.go===k)}
+for(const b of all('[data-go]'))b.onclick=()=>{season(b.dataset.go);scrollTo(0,0)};
+season(cur);tide();lows();show(true);
+addEventListener('hashchange',()=>show());addEventListener('resize',()=>{if(!stops[0].hidden)tide()});setInterval(tide,5*MIN);
+}
+</script></body></html>
