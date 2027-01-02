@@ -1684,6 +1684,122 @@
 "m": []
 },
 {
+"k": "fil",
+"n": "Coastal road, filled sea",
+"x": 72.8068,
+"y": 18.9766,
+"s": "Filled mostly between 2018 and 2022",
+"t": "About 82 hectares of open sea between Priyadarshini Park and Worli became land. Almost all of it shows in pictures by early 2022. A study of December 2026 gets 77 to 83. In January 2026 the Supreme Court said this land must never be used for homes or shops, and should stay open to the public.",
+"f": "",
+"u": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+"w": "Nalin Khare, Mumbai’s reclaimed land from space, December 2026",
+"m": [
+[
+"https://www.freepressjournal.in/mumbai/reclaimed-mumbai-coastal-road-land-must-remain-open-to-public-supreme-court",
+"Free Press Journal, on the court’s order, January 2026"
+]
+]
+},
+{
+"k": "fil",
+"n": "Nhava Sheva, the port’s newest terminal",
+"x": 72.9392,
+"y": 18.931,
+"s": "Filled between 2022 and 2026",
+"t": "About 115 hectares of harbour at the south end of the port were open water in 2018. About 65 had gone by early 2024, and nearly all of it by early 2026. The last of it is a bay behind the quay. The figure includes the quay itself. The terminal’s second half opened in September 2025.",
+"f": "",
+"u": "https://www.freepressjournal.in/mumbai/pm-modi-singapore-pm-inaugurate-phase-ii-of-psa-mumbai-terminal-at-jawaharlal-nehru-port",
+"w": "Free Press Journal, September 2025",
+"m": []
+},
+{
+"k": "fil",
+"n": "Butcher Island, filled side",
+"x": 72.9004,
+"y": 18.9587,
+"s": "Filled between 2018 and 2026",
+"t": "About 15 hectares of harbour on the island’s west side are now land. Nine were there by early 2022. In September 2025 the port asked to fill 4 hectares of sea at the island for more oil tanks, with soil from the coastal road tunnel. Whether that is part of what shows here is not known.",
+"f": "",
+"u": "https://www.constructionworld.in/transport-infrastructure/ports-and-shipping/mumbai-port-seeks-nod-to-reclaim-sea-at-jawahar-dweep/78783",
+"w": "Construction World, September 2025",
+"m": []
+},
+{
+"k": "fil",
+"n": "Bandra, platform for the next sea link",
+"x": 72.8188,
+"y": 19.0611,
+"s": "Built out since 2022",
+"t": "A strip of about 4 hectares runs out from the shore, for building the bridge to Versova. The December 2026 study calls it a construction platform. Whether it will be taken away afterwards has not been found.",
+"f": "",
+"u": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+"w": "Nalin Khare, Mumbai’s reclaimed land from space, December 2026",
+"m": []
+},
+{
+"k": "fil",
+"n": "Bandra, at the first sea link",
+"x": 72.8308,
+"y": 19.0476,
+"s": "Filled between 1999 and 2001",
+"t": "About 17 hectares of Mahim Bay beside the Bandra end of the sea link. It was still water in early 1999 and land by early 2001. The permit of January 1999 was for 4.7 hectares. A letter of April 2000 raised it to 27.",
+"f": "Fishers went to the Bombay High Court in 1999, and their case was heard apart from the others. The court dismissed the three other petitions in October 2001.",
+"u": "https://elaw.org/resource/india-rambhau-patil-v-maharashtra-state-road-development-corporation-wp-3482000-20001009worl",
+"w": "Bombay High Court, Rambhau Patil and others, 2001",
+"m": [
+[
+"https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+"Nalin Khare, Mumbai’s reclaimed land from space, December 2026"
+]
+]
+},
+{
+"k": "fil",
+"n": "Prince’s and Victoria Docks, filled",
+"x": 72.8454,
+"y": 18.9538,
+"s": "Filled between about 2011 and 2015",
+"t": "About 17 hectares of water inside the old docks were filled, for a container terminal planned offshore. The port’s chairman said in 2021 that this was filling old basins and not taking land from the sea. A marina is now planned here.",
+"f": "",
+"u": "https://www.seatrade-maritime.com/ports-logistics/mumbai-port-build-new-container-terminal",
+"w": "Seatrade Maritime, May 2021",
+"m": [
+[
+"https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+"Nalin Khare, Mumbai’s reclaimed land from space, December 2026"
+]
+]
+},
+{
+"k": "fil",
+"n": "Wadala’s salt pans, gone dry",
+"x": 72.8783,
+"y": 19.016,
+"s": "Dry since 2024",
+"t": "About 30 hectares of salt pans east of the freeway. They were white in the salt season until April 2024. By that October they were brown, and no white has shown in the two seasons since. The December 2026 study lists the place as filled water it could not identify. The banks between the pans can still be seen in December 2026, so they look dried out and not built on.",
+"f": "Gopal MS knows the large building site next to them, by the freeway, as quarters of the Central Public Works Department. A 2025 report speaks of offices and staff quarters for customs and excise on 55 acres of salt land at Wadala. Who worked these pans, and why they stopped, has not been found.",
+"u": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+"w": "Nalin Khare, Mumbai’s reclaimed land from space, December 2026",
+"m": [
+[
+"https://www.freepressjournal.in/mumbai/dharavi-redevelopment-project-update-state-government-designates-about-256-acres-salt-pan-land",
+"Free Press Journal, on the quarters, April 2025"
+]
+]
+},
+{
+"k": "fil",
+"n": "Navi Mumbai airport, filled water",
+"x": 73.0548,
+"y": 18.9945,
+"s": "Filled mostly between 2018 and 2022",
+"t": "At least 75 hectares that held water in early 2018, in creeks, ponds and low ground, are dry airport land now. Work had begun before these pictures, so the full figure is higher.",
+"f": "The villages that stood here have their own pages on this map.",
+"u": "https://registry.opendata.aws/sentinel-2-l2a-cogs",
+"w": "Worked out for this map from Sentinel-2 pictures",
+"m": []
+},
+{
 "k": "lft",
 "n": "Dungi",
 "x": 73.068,
