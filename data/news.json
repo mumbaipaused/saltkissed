@@ -1,9 +1,9 @@
 [
 {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "r": "Mumbai city",
 "n": "Fish market told to move",
-"t": "The BMC told licensed traders (335 or 360, reports differ) to leave by 20 December 2026 and shut the gates on the 21st. After clashes the mayor had them reopened on the 22nd, and said nobody would be moved until the new space at Crawford Market is ready. On the 23rd the High Court told the BMC to put a nodal officer and team on site. The BMC says the work needs up to 30 days. The sit-in, over space, air and drainage, was still on at the end of December. The fishers' union says it will also challenge the developer's tender in court. Next hearing 5 January 2027.",
+"t": "The BMC told licensed traders (335 or 360, reports differ) to leave by 20 December 2026 and shut the gates on the 21st. After clashes the mayor had them reopened on the 22nd, and said nobody would be moved until the new space at Crawford Market is ready. On the 23rd the High Court told the BMC to put a nodal officer and team on site. The BMC says the work needs up to 30 days. The sit-in, over space, air and drainage, goes on, and traders plan a bigger protest from 4 January 2027. They say a promised meeting with the chief minister has not happened. They would accept a site within 5 km with proper facilities, but not the basement. The fishers' union says it will also challenge the developer's tender in court. Next hearing 5 January 2027.",
 "w": [
 "Chhtrapati Shivaji Maharaj Fish Market"
 ],
@@ -15,6 +15,10 @@
 ]
 ],
 "l": [
+[
+"https://www.aaplamahanagar.com/mahamumbai/mumbai/mumbai-crawford-fish-market-issue-will-rise-again-warning-by-fish-sellers/1037062/",
+"Aapla Mahanagar, 1 January 2027"
+],
 [
 "https://pudhari.news/maharashtra/palghar/crawford-market-fish-market-relocation-protest-harshwardhan-sapkal-sb97",
 "Pudhari, 31 December 2026"
@@ -45,6 +49,21 @@
 ]
 ],
 "k": 1
+},
+{
+"d": "2027-01-01",
+"r": "Maharashtra",
+"n": "Two fast boats to police illegal fishing",
+"t": "The state will buy two fast patrol boats, for Rs 9.5 crore with running costs, against illegal fishing and boats coming in from other states. Small fishers have long complained of purse-seine and LED-light fishing. The report does not say where the boats will be based.",
+"w": [],
+"at": [],
+"l": [
+[
+"https://prahaar.in/2027/01/01/two-high-speed-patrol-boats-to-prevent-illegal-fishing-infiltration",
+"Prahaar, 1 January 2027"
+]
+],
+"k": 0
 },
 {
 "d": "2026-12-31",
@@ -450,6 +469,36 @@
 ],
 "k": 0,
 "p": "Thane Coastal Road 2"
+},
+{
+"d": "2026-12-14",
+"r": "Maharashtra",
+"n": "State sea catch dips, then recovers",
+"t": "Maharashtra's sea catch was 4,34,574 tonnes in 2023-24, down 11,682 tonnes in a year, and 4,63,758 tonnes in 2024-25. That is just under the 4,67,232 tonnes of 2018-19. The fisheries minister told the Assembly that climate change, cyclones, pollution and human activity at sea explain the swings. No figures by district are given.",
+"w": [],
+"at": [],
+"l": [
+[
+"https://fisheriesindia.com/2026/12/maharashtra-marine-catch-fell-11682-tonnes-then-rebounded.html",
+"Fisheries India, 14 December 2026"
+]
+],
+"k": 1
+},
+{
+"d": "2026-12-10",
+"r": "Mumbai",
+"n": "Filled sea and new mangroves, measured from space",
+"t": "One researcher's satellite study finds about 150 hectares of sea built over in Greater Mumbai since 1988, more than half of it for the coastal road. About 830 hectares of former water and mud turned green, mostly mangroves along Thane Creek and at Sewri. The author says the built-over figure is an undercount.",
+"w": [],
+"at": [],
+"l": [
+[
+"https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+"Towards Data Science, 10 December 2026"
+]
+],
+"k": 1
 },
 {
 "d": "2026-12-03",
